@@ -8,8 +8,12 @@ comparison and standalone reproduction. The [public network pilot](docs/redesign
 passed exhaustive correctness checks and failed both research criteria.
 The [operating follow-up](docs/redesign/WARM_FINDINGS.md) passed exhaustive
 recovery, sensitivity and compact matching checks. It missed the full
-runtime criterion. 126 tests passed via `python -m pytest -q` and compilation
-passed. Raw archive restored locally. Independent replication is pending.
+runtime criterion. The [hosted Linux reproduction](docs/redesign/REPRODUCTION_RESULT.md)
+matched the Windows operating records and timing decisions. The later
+[two-controller study](docs/redesign/TRANSFER_FINDINGS.md) passed exact
+recovery but failed sensitivity across both controllers and cities.
+133 tests passed via `python -m pytest -q` and compilation passed.
+Raw archives restored locally. Independent investigator review is pending.
 Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining
 sections describe the archived project.

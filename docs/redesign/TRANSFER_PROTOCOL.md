@@ -30,4 +30,7 @@ Protocol commit `f330f9a`. Use the existing research environment and fresh outpu
 ```powershell
 python scripts/run_external.py --fetch
 python scripts/run_transfer.py --output results/outage_atlas/transfer_001 2> results/outage_atlas/transfer_001.stderr.log
+python scripts/check_transfer.py results/outage_atlas/transfer_001 --export results/outage_atlas/transfer_checked_new
 ```
+
+The checker verifies inventory hashes, reconstructs packet delivery slots, checks every timer update and lockout, compares class membership with the full census, and exports the tables. The cases file is gzip-compressed CSV. Read case, representative and actions as text. Each timer write records controlled tick, native phase index, elapsed time, nominal duration, remaining time before and after. Count exposed windows only through first divergence so later consequences cannot masquerade as causes.

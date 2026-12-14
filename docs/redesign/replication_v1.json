@@ -1,0 +1,164 @@
+{
+  "frozen_checkout": "5da0b05dca650f8a14a81e2c1b2b89d14fa44249",
+  "run": {
+    "id": 49250431573,
+    "head_sha": "9805ef8f1ae0734259c2793b7c7df477f6c4829d",
+    "name": "Replicate operating census",
+    "event": "push",
+    "run_attempt": 1,
+    "head_branch": "codex/warm-replication",
+    "path": ".github/workflows/warm-replication.yml",
+    "html_url": "https://github.com/AryanK07/Robust-Multi-Agent-Traffic-Signal-Control-under-Packet-Loss-and-Delay/actions/runs/49250431573",
+    "status": "completed",
+    "conclusion": "success",
+    "run_started_at": "2026-12-14T09:05:01Z",
+    "updated_at": "2026-12-14T09:11:15Z"
+  },
+  "job": {
+    "id": 151518836977,
+    "name": "replicate",
+    "labels": [
+      "ubuntu-24.04"
+    ],
+    "html_url": "https://github.com/AryanK07/Robust-Multi-Agent-Traffic-Signal-Control-under-Packet-Loss-and-Delay/actions/runs/49250431573/job/151518836977",
+    "status": "completed",
+    "conclusion": "success",
+    "started_at": "2026-12-14T09:05:05Z",
+    "completed_at": "2026-12-14T09:11:15Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-14T09:05:05Z",
+        "completed_at": "2026-12-14T09:05:08Z"
+      },
+      {
+        "name": "Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-14T09:05:08Z",
+        "completed_at": "2026-12-14T09:05:13Z"
+      },
+      {
+        "name": "Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-14T09:05:13Z",
+        "completed_at": "2026-12-14T09:05:14Z"
+      },
+      {
+        "name": "Install pinned simulator and verify original benchmark inputs",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-14T09:05:14Z",
+        "completed_at": "2026-12-14T09:05:24Z"
+      },
+      {
+        "name": "Run full reference census",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-14T09:05:24Z",
+        "completed_at": "2026-12-14T09:10:49Z"
+      },
+      {
+        "name": "Time the three grouping methods sequentially",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-14T09:10:49Z",
+        "completed_at": "2026-12-14T09:10:58Z"
+      },
+      {
+        "name": "Measure long window matching",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-14T09:10:58Z",
+        "completed_at": "2026-12-14T09:11:07Z"
+      },
+      {
+        "name": "Audit all classes and outcomes",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-14T09:11:07Z",
+        "completed_at": "2026-12-14T09:11:10Z"
+      },
+      {
+        "name": "Compare all case records to the original Windows study",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9,
+        "started_at": "2026-12-14T09:11:10Z",
+        "completed_at": "2026-12-14T09:11:10Z"
+      },
+      {
+        "name": "Compare end-to-end criterion",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-14T09:11:10Z",
+        "completed_at": "2026-12-14T09:11:10Z"
+      },
+      {
+        "name": "Compare compact matching criterion",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-14T09:11:10Z",
+        "completed_at": "2026-12-14T09:11:10Z"
+      },
+      {
+        "name": "Retain derived evidence and warnings",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12,
+        "started_at": "2026-12-14T09:11:10Z",
+        "completed_at": "2026-12-14T09:11:13Z"
+      },
+      {
+        "name": "Post Run actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 23,
+        "started_at": "2026-12-14T09:11:13Z",
+        "completed_at": "2026-12-14T09:11:13Z"
+      },
+      {
+        "name": "Post Run actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 24,
+        "started_at": "2026-12-14T09:11:13Z",
+        "completed_at": "2026-12-14T09:11:13Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 25,
+        "started_at": "2026-12-14T09:11:13Z",
+        "completed_at": "2026-12-14T09:11:13Z"
+      }
+    ]
+  },
+  "artifact": {
+    "id": 16733866525,
+    "name": "operating-reproduction",
+    "digest": "sha256:04d192c36873c8a021e787a902ff42a9c42d64194fb051480e168ee9afda3799",
+    "size_in_bytes": 62453,
+    "created_at": "2026-12-14T09:11:12Z",
+    "expires_at": "2026-12-28T09:11:11Z"
+  },
+  "reference_sha256_after_decompression_and_lf_normalization": {
+    "outcomes.csv.gz": "63698bdc50fe9f4c70b3f24889f8791fa2c34930b9cd7e8ae0807e3cbeb0a02e",
+    "decisions.csv": "348fe5fd59c09c9aa11d25935183358b0050546cde07ae81063d6bdfd7fa15ee",
+    "effects.csv": "c284a4eeb1d37a5c4d051ff72ab71cf540762e4c3870a3e5e15810379e78259b"
+  }
+}

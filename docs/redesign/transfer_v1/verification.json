@@ -1,0 +1,102 @@
+{
+  "source": {
+    "manifest": {
+      "mode": "transfer",
+      "commit": "069781466c4a940f633a0439b25fcbd80c7eebdd",
+      "config": {
+        "periods": [
+          [
+            600,
+            96101
+          ],
+          [
+            1200,
+            96102
+          ]
+        ],
+        "controllers": [
+          "cut",
+          "extend"
+        ],
+        "warmup": 90,
+        "prime": 30,
+        "onsets": 90,
+        "tail": 10,
+        "max_length": 10,
+        "extra_ticks": [
+          0,
+          4
+        ],
+        "minimum_green": 5,
+        "extension_seconds": 4,
+        "workers": 8,
+        "repeats": 1,
+        "shuffle_seed": 96200,
+        "revision": "f1ed9a174f8de41fc9d8689373b836bc882570dc",
+        "networks": {
+          "cologne3": {
+            "light": "360082",
+            "begin": 25200,
+            "sha256": {
+              "LICENSE": "306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6",
+              "cologne3.net.xml": "63784251ef0419b084a92870dd1ca1d7ff6a4e2e0ae925f4e854f46528f8b674",
+              "cologne3.rou.xml": "65b51b62aa1cfe101b43b0c2591158ae3ab613b7075af135414f96c7d06f87fc",
+              "cologne3.sumocfg": "cfd7bd050f991844ac4c569135526c7e1d6b568049eaf7d4992fb9aaf77c64f8"
+            }
+          },
+          "ingolstadt7": {
+            "light": "32564122",
+            "begin": 57600,
+            "sha256": {
+              "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+              "ingolstadt7.net.xml": "dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b",
+              "ingolstadt7.rou.xml": "1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2",
+              "ingolstadt7.sumocfg": "c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72"
+            }
+          }
+        }
+      },
+      "system": "Windows-11-10.0.26300-SP0",
+      "python": "3.14.0",
+      "versions": {
+        "libsumo": "1.27.1",
+        "traci": "1.27.1",
+        "sumolib": "1.27.1",
+        "PyYAML": "6.0.3"
+      },
+      "created": "2026-12-14T09:07:43.929110+00:00",
+      "sources": {
+        "configs/atlas_external.yaml": "5da36aa5f92322157e6f8099182de0582b619a3314fc4a51dc08b8ab8745a914",
+        "configs/atlas_warm.yaml": "9a54803af0c50c74804da1e4d3a59d4c636bb65c6671fc147143c74b7968e745",
+        "scripts/run_external.py": "d98266c78add8d1c60be4d0f963e632bac1cb70dcdc4dd477cf79ebae6d3877e",
+        "configs/atlas_transfer.yaml": "a234e80847ed90255eb5ce9835ce6c9c8dd50930b826f0f23d8a955218e2ef68",
+        "scripts/run_transfer.py": "4b956e3f4ed10759a684f5e87394a79213f0e5147ca6d0e1276860dbe1040623",
+        "scripts/run_warm.py": "79ca639e616051cc41b73cd6aa17ab93aae1b42aaa0d2c1178a20d7aa3e9d568",
+        "scripts/run_warm_grouped.py": "59f240096732bd4aa7daa078d9f8f130b2d09c09c12964e1b9e7e912619632f8",
+        "scripts/run_warm_scaling.py": "aac4aad3aeffed19f4dc7a4656936bf3347a3d98d256565273aba5fe80a165c7",
+        "src/traffic_control/atlas/__init__.py": "72fb5ed2b6eead9afa63f24ba2699af22272e6193a6a8f1da9330c28369ba61a",
+        "src/traffic_control/atlas/corridor.py": "accd8b6a2ef0a7bced68e7f826f004ede3d46cfdb94afa21bb46f6673776953b",
+        "src/traffic_control/atlas/indexed.py": "6b4b62c7ff3886a5863ff317faf93ed701106052165224e9de72b5eae6a848bb",
+        "src/traffic_control/atlas/partition.py": "19b105c051cf14aa44e2c795b704762d7943d720f83c8491329f4ade99b52f19",
+        "src/traffic_control/atlas/pilot.py": "f6180f98b1c0da4dad573c8e414cd2d0348f2b4e6e2ba93650916371a8eefa3f",
+        "src/traffic_control/atlas/public_network.py": "74c68d4c20b4dfb270f22b8d26422e65daa68caebe8711c00c230337aa52ab59",
+        "src/traffic_control/atlas/ranges.py": "3a14c9bf6470d09b1eb122f20bcbf1686bf99d98590ffbb0a9aca89a7ac76e78",
+        "src/traffic_control/atlas/study.py": "def7159cb4dd512184e4b36e5fc95ee971e60b3dafc43a6d3a41158d60a4c97e",
+        "src/traffic_control/atlas/warm.py": "f9bd88065dfd372f701c77c6dd90cdb40add7bd6864e00caa5d45942061ad120",
+        "src/traffic_control/atlas/warm_compare.py": "c9d64ff5751a9d976f4e92c9016d29f668fb9d20d51dc5b35a6f4f68e120202e"
+      }
+    },
+    "files": 122,
+    "inventory": "10c4986b28582ae1e11a37919ea83b84f529a01d16d3a17611227c9e0e6ca48a",
+    "wall": 412.92096360001597
+  },
+  "cases": 14408,
+  "by_controller_and_city": {
+    "cut-cologne3": 166,
+    "cut-ingolstadt7": 0,
+    "extend-cologne3": 0,
+    "extend-ingolstadt7": 0
+  },
+  "sensitivity": false,
+  "distinct_classes": 12
+}

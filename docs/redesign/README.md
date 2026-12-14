@@ -1,6 +1,10 @@
 # Outage Atlas — Exact simulation reuse for traffic-signal telemetry interruptions
 
-**Latest follow-up.** The [operating study](WARM_FINDINGS.md) detected
+**Latest follow-up.** The [transfer test](TRANSFER_FINDINGS.md) recovered
+all outcomes but failed the sensitivity criterion across controllers.
+The earlier [cross-machine reproduction](REPRODUCTION_RESULT.md) matched.
+
+The [operating study](WARM_FINDINGS.md) detected
 post-initialization changes on both networks. See the [generated report](warm_v1/report.md)
 for the separate runtime and compact matching results.
 

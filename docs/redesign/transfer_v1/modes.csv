@@ -1,0 +1,17 @@
+controller,block,mode,cases,changed,distinct_first_ticks,healthy_queue,lower,higher,min_delta,max_delta,affected_windows,altered_ticks
+cut,cologne3-600-96101,loss,900,0,0,142,0,0,0,0,157,157
+cut,cologne3-600-96101,delay-4,900,0,0,142,0,0,0,0,178,178
+cut,cologne3-1200-96102,loss,900,83,2,908,0,83,0,47,321,628
+cut,cologne3-1200-96102,delay-4,900,83,2,908,0,83,0,47,302,618
+cut,ingolstadt7-600-96101,loss,900,0,0,57,0,0,0,0,185,185
+cut,ingolstadt7-600-96101,delay-4,900,0,0,57,0,0,0,0,200,200
+cut,ingolstadt7-1200-96102,loss,900,0,0,110,0,0,0,0,80,80
+cut,ingolstadt7-1200-96102,delay-4,900,0,0,110,0,0,0,0,83,83
+extend,cologne3-600-96101,loss,900,0,0,629,0,0,0,0,72,72
+extend,cologne3-600-96101,delay-4,900,0,0,629,0,0,0,0,72,72
+extend,cologne3-1200-96102,loss,900,0,0,722,0,0,0,0,147,148
+extend,cologne3-1200-96102,delay-4,900,0,0,722,0,0,0,0,147,148
+extend,ingolstadt7-600-96101,loss,900,0,0,98,0,0,0,0,85,85
+extend,ingolstadt7-600-96101,delay-4,900,0,0,98,0,0,0,0,64,64
+extend,ingolstadt7-1200-96102,loss,900,0,0,99,0,0,0,0,47,47
+extend,ingolstadt7-1200-96102,delay-4,900,0,0,99,0,0,0,0,47,47

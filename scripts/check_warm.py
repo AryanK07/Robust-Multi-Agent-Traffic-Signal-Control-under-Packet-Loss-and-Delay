@@ -39,7 +39,7 @@ def inventory(path, cfg, mode):
                 wall=read(path/"elapsed.json")["wall"])
 
 
-def verify_frames(raw, c, outcome, horizon):
+def verify_frames(raw, c, outcome, horizon, *, controller="cut"):
     """Use direct timestamp assignment to delivery slots, independent of Calendar."""
     require(len(raw) == horizon, "trace length")
     slots = [-1]*horizon
@@ -50,26 +50,35 @@ def verify_frames(raw, c, outcome, horizon):
             if arrival < horizon:
                 slots[arrival] = t  # iteration in generation order resolves ties
     latest, queues = -1, 0
-    actions = []
+    require(controller in ("cut", "extend"), "unknown comparison direction")
+    actions, altered = [], []
     for t, (a, b, main, eligible, sample, switched) in enumerate(raw):
         latest = max(latest, slots[t])
         value = raw[latest][4] if latest >= 0 else 0
-        require(main and a % 2 == b % 2 == 0 and min(a, b, sample) >= 0, "invalid observation")
-        require(switched == (eligible and a-b < value), f"decision at {t} in {c}")
+        require(main == (controller == "cut") and a % 2 == b % 2 == 0
+                and min(a, b, sample) >= 0, "invalid observation")
+        decision = a-b < value if controller == "cut" else a-b > value
+        require(switched == (eligible and decision), f"decision at {t} in {c}")
+        if eligible and value != sample:
+            altered.append((t, value, sample))
         actions.append("1" if switched else "0")
         queues += a+b
     require(outcome["actions"] == "".join(actions), "recorded actions")
     require(2*outcome["queue_seconds"] == queues, "reported queue")
+    return altered
 
 
-def reference(path, cfg):
+def reference(path, cfg, *, observe=None):
     grid = {key(c): c for c in [NOMINAL, *cases(cfg)]}
     table, trajectories = {}, {}
     prime = None
     for row in read_reference(path):
         label, raw, outcome = row["case"], row["frames"], row["outcome"]
         require(label in grid and label not in table, f"unexpected case {label}")
-        verify_frames(raw, grid[label], outcome, cfg["prime"] + cfg["onsets"] + cfg["tail"])
+        altered = verify_frames(raw, grid[label], outcome, cfg["prime"] + cfg["onsets"] + cfg["tail"],
+                                controller=cfg.get("controller", "cut"))
+        if observe is not None:
+            observe(grid[label], raw, outcome, altered)
         if prime is None:
             prime = raw[:cfg["prime"]]
         require(raw[:cfg["prime"]] == prime, "unpaired prime")

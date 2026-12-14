@@ -6,6 +6,17 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
+**[Two-controller transfer study](docs/redesign/TRANSFER_FINDINGS.md)** ·
+[Generated report](docs/redesign/transfer_v1/report.md) ·
+[Cross-machine reproduction](docs/redesign/REPRODUCTION_RESULT.md)
+
+All 14,408 new case records were recovered. Only two first decisions
+accounted for all 166 changed windows. The extension rule never acted
+on the new periods, so the sensitivity criterion failed. Phase 12 remains
+on hold.
+
+## Earlier operating study
+
 **[Operating-interruption study and decision](docs/redesign/WARM_FINDINGS.md)** ·
 [Checked results](docs/redesign/warm_v1/report.md) ·
 [Reproduction](docs/redesign/WARM_PROTOCOL.md)
@@ -14,7 +25,8 @@ After 30 healthy controller ticks, 250 of 10,800 interruption windows
 changed actions across three distinct first-decision points. All three
 grouping methods reproduced the exhaustive cases with 13 simulations per
 pass. The tree improved compact long-window matching. It missed the
-end-to-end runtime criterion. Independent replication remains open.
+end-to-end runtime criterion. Both timing decisions repeated on hosted
+Ubuntu, with matching traffic and action records.
 
 ## Earlier public pilot
 

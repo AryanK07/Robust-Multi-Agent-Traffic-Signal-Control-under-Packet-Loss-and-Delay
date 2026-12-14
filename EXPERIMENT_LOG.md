@@ -1,5 +1,28 @@
 # Experiment Log
 
+## Two-controller transfer study transfer_001 — 2026-12-14
+
+[Protocol](docs/redesign/TRANSFER_PROTOCOL.md) `f330f9a`, simulation commit
+`0697814`, `configs/atlas_transfer.yaml`. RESCO Cologne3 and Ingolstadt7
+at offsets 600 and 1200 s, paired seeds 96101 and 96102. Green shortening
+and one-time green extension, no learning. Native warm-up 90 s, 30 healthy
+ticks, 90 starts, lengths 1–10 and loss or four additional seconds of delay.
+14,400 interruptions plus eight healthy references. Exact recovery passed.
+The sensitivity criterion failed. All 166 changed windows arose from two
+decisions in one shortening block. No extensions occurred. [Results, warnings,
+post hoc diagnosis and console correction](docs/redesign/TRANSFER_FINDINGS.md).
+Raw records under `results/outage_atlas/transfer_001`.
+
+## Cross-machine operating study reproduction — 2026-12-14
+
+Hosted Ubuntu 24.04, Python 3.12, SUMO 1.27.1. Workflow `9805ef8` at
+`codex/warm-replication` checked out `5da0b05` and used the original
+operating design, seeds, networks and cases. Full census, grouped
+assessment and scaling repeated. All three case and effect tables matched
+the Windows checkout and both timing decisions repeated. The
+[job record](docs/redesign/REPRODUCTION_RESULT.md) documents the
+scope and evidence retention. Automated reproduction only.
+
 ## Operating interruption study warm_001 — 2026-12-14
 
 Protocol `8242941`, reference `0288787`, grouped and scaling arms `84db114`.

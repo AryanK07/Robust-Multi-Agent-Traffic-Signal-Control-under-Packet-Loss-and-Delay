@@ -1,0 +1,9 @@
+controller,block,eligible,actions,operating_actions,cases,classes,affected_windows,altered_ticks,changed,pivots,lower,higher
+cut,cologne3-600-96101,6,6,5,1800,1,335,335,0,0,0,0
+cut,cologne3-1200-96102,18,9,6,1800,5,623,1246,166,2,0,166
+cut,ingolstadt7-600-96101,5,5,4,1800,1,385,385,0,0,0,0
+cut,ingolstadt7-1200-96102,5,4,3,1800,1,163,163,0,0,0,0
+extend,cologne3-600-96101,4,0,0,1800,1,144,144,0,0,0,0
+extend,cologne3-1200-96102,5,0,0,1800,1,294,296,0,0,0,0
+extend,ingolstadt7-600-96101,3,0,0,1800,1,149,149,0,0,0,0
+extend,ingolstadt7-1200-96102,3,0,0,1800,1,94,94,0,0,0,0

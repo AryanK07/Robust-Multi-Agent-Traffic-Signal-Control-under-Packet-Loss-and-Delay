@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+- Verified the transfer study against fresh exhaustive simulations and
+  documented the inactive extension rule. Added timer and threshold checks,
+  a compressed case table and a Windows-safe console summary.
+
+- Reproduced the original operating census on hosted Ubuntu and preserved
+  the GitHub checks and artifact provenance. The same timing decisions held.
+
 - Added an opt-in single green extension and a separate transfer runner
   under the frozen design in `f330f9a`. Preserved the earlier cut rule.
 
