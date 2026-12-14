@@ -4,6 +4,9 @@
 
 ### Outage Atlas research prototype
 
+- Added a two-signal SUMO corridor, explicit delivery calendar and separate
+  exhaustive and grouped runners with per-case trace and trip verification.
+
 - Compared eight directions and specified a finite, independently checked
   burst study. Added an inverse duration calculation and feedback-loop tests.
 

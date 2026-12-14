@@ -6,6 +6,17 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
+The separate [Outage Atlas redesign](docs/redesign/PROTOCOL.md) evaluates
+communication interruptions offline. See the [decision](docs/redesign/DECISION.md)
+and [evidence matrix](docs/redesign/EVIDENCE.md). With the research environment
+below and netconvert on PATH, run the development census on a clean checkout:
+
+```powershell
+python scripts/run_atlas.py --output results/outage_atlas/reproduction_001
+```
+
+Choose a new output name each time. This uses its own synthetic corridor.
+
 **Phase 11 audit, controlled follow-up, analysis and verified research archive
 are complete. Phase 12 has not started.**
 
