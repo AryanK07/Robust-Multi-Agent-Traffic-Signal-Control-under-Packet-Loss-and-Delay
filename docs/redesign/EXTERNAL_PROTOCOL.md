@@ -29,3 +29,14 @@ Within each block independently time five arms in seeded shuffled order. All sta
 Repeat arms 4 and 5 in two further shuffled pairs on sensitive blocks. Use within-block median wall times then report per-network and pooled sums, plus CPU time and raw repeats. Include simulation startup, reset, readback, matching and expansion. Exclude imports, downloads, serialization and post-run checks. Same sequential process. Controls are separate. Secondary diagnostic on the healthy trace of each sensitive block compares matching alone for all onsets admitting 60 ticks, both modes and all lengths 1–60, five shuffled paired measurements with identical expanded membership. Check equality. This is computational scaling only, without fresh physical validation on that larger grid.
 
 A useful pilot needs zero discrepancies, changed behaviour in both cities, and fewer sensitive-block simulations than nominal-only. Require at least 10% lower pooled wall time than the fastest other exact arm and lower time in each city to motivate a runtime advantage study. A matching-only gain cannot satisfy this criterion. This engineering threshold is provisional. If it fails, limit claims to correctness, costs and compact characterization. No inference from nested windows, timing repeats or the small number of seeds. Retain all outcomes and require separate replication before generalizing.
+
+## Reproduction
+
+Protocol commit `313aa15`. From the repository root with the [research environment](REPRODUCTION.md), use an unused output name and capture stderr in a fresh file. The first command retrieves missing benchmark files, without replacing existing files. Both commands verify hashes. Expect repeated native SUMO warnings for Ingolstadt.
+
+```powershell
+python scripts/run_external.py --fetch
+python scripts/run_external.py --output results/outage_atlas/public_001 2> results/outage_atlas/public_001.stderr.log
+```
+
+Each block stores ordered runs with frame inputs, actual action sequences, outcome digests, owners, intervals for the pending cases, CPU and wall time. The independent census also checks full-length bands for every representative. Warnings are outside the JSON inventory. Use a new folder and log on replication. Hashes detect accidental changes to the recorded files. They do not authenticate the author.

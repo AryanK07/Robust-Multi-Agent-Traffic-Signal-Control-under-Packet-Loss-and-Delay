@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Froze the two-city pilot in `313aa15`. Added a checked public input loader,
+  static-program adapter, indexed duration bounds and timed replay baselines.
+
 ### Outage Atlas research prototype
 
 - Verified all 1,152 synthetic interruption windows against exhaustive SUMO.

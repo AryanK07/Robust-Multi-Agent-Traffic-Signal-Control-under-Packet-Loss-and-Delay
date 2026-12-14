@@ -5,7 +5,8 @@
 Separate redesign on `codex/outage-atlas` (2026-12-14). The
 [Outage Atlas prototype](docs/redesign/README.md) passed its development
 comparison and standalone reproduction. 111 tests passed and compilation
-passed. The next research step is independent benchmark validation.
+passed. The [public network pilot](docs/redesign/EXTERNAL_PROTOCOL.md)
+is a separate validation step with a frozen design and timed baselines.
 No agency data, field deployment or final novelty claim. The remaining
 sections describe the archived project.
 
