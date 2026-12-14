@@ -21,7 +21,9 @@ Week 2 completed [extension and fixed-onset checks](docs/redesign/BOUNDARY_FINDI
 at runner commit `873dd68`. All 516 records matched. The long compact
 timing criterion passed. Short city queries favored prefix replay.
 152 tests passed via `python -m pytest -q` and compilation passed.
-Week 3 covers release verification, investigator review materials and venue fit.
+Week 3 has a [review candidate](docs/redesign/RELEASE.md) and an
+[investigator worksheet](docs/redesign/REVIEW_PACKET.md). Clean checkout
+verification and venue review are in progress.
 Raw archives restored locally. Independent investigator review is pending.
 Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining

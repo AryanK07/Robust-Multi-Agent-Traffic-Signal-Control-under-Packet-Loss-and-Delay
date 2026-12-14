@@ -2,6 +2,8 @@
 
 **[Publication roadmap](PUBLICATION_ROADMAP.md)** · Current scope, evidence limits and the proposed Phase 12 decision.
 
+[Review candidate and reproducibility commands](RELEASE.md) · [Investigator worksheet](REVIEW_PACKET.md)
+
 **Week 2 findings.** The [boundary study](BOUNDARY_FINDINGS.md) exercised
 both extension directions on a designed crossing and measured the cost
 of matching on fixed inputs. [Generated results](boundary_v1/report.md)

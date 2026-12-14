@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Added an Outage Atlas review candidate with an isolated dependency lock,
+  archived outputs, offline verification, generated figures and manual checks.
+
 - Verified extension recovery and fixed-onset timing. Preserved the two
   run directories and logs in a small archive with a tested report rebuild.
 

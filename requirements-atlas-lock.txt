@@ -1,0 +1,9 @@
+# Outage Atlas release candidate, Windows x64, CPython 3.14.0.
+# The shared lock pins the numerical stack, pytest, YAML and SUMO Python packages.
+# netconvert 1.27.1 is an external executable. See docs/redesign/RELEASE.md.
+-r requirements-research-lock.txt
+colorama==0.4.6
+iniconfig==2.3.0
+pluggy==1.6.0
+Pygments==2.21.0
+tzdata==2025.3

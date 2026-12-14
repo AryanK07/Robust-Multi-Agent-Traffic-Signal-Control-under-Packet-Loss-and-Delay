@@ -10,6 +10,9 @@ The active research direction is **Outage Atlas**. See the
 [publication roadmap](docs/redesign/PUBLICATION_ROADMAP.md) for the proposed
 validation and drafting schedule.
 
+[Outage Atlas review candidate](docs/redesign/RELEASE.md) ·
+[Independent review worksheet](docs/redesign/REVIEW_PACKET.md)
+
 [Extension boundary checks and fixed-onset timing](docs/redesign/BOUNDARY_FINDINGS.md) ·
 [Generated results](docs/redesign/boundary_v1/report.md)
 
