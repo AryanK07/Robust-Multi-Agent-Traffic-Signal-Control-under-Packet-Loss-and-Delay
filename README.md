@@ -6,6 +6,18 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
+**[Operating-interruption study and decision](docs/redesign/WARM_FINDINGS.md)** ·
+[Checked results](docs/redesign/warm_v1/report.md) ·
+[Reproduction](docs/redesign/WARM_PROTOCOL.md)
+
+After 30 healthy controller ticks, 250 of 10,800 interruption windows
+changed actions across three distinct first-decision points. All three
+grouping methods reproduced the exhaustive cases with 13 simulations per
+pass. The tree improved compact long-window matching. It missed the
+end-to-end runtime criterion. Independent replication remains open.
+
+## Earlier public pilot
+
 **[Public-network pilot and decision](docs/redesign/PUBLIC_FINDINGS.md)**
 ([generated tables](docs/redesign/public_v1/report.md)). All 1,200 interruption
 windows matched exhaustive simulation. Atlas and direct replay both used

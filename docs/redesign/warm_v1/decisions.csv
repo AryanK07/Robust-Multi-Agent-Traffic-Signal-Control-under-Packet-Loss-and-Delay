@@ -1,0 +1,4 @@
+block,tick,served,opposed,threshold,fresh,healthy_cut,loss,delay,received
+cologne3-300-94101,110,2,1,2,3,True,45,45,0 1 2
+cologne3-900-94102,91,3,1,4,5,True,55,55,1 4
+ingolstadt7-300-94101,108,1,1,0,1,True,22,28,0

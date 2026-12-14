@@ -1,5 +1,22 @@
 # Experiment Log
 
+## Operating interruption study warm_001 — 2026-12-14
+
+Protocol `8242941`, reference `0288787`, grouped and scaling arms `84db114`.
+[Design](docs/redesign/WARM_PROTOCOL.md), `configs/atlas_warm.yaml` and pinned
+RESCO inputs from `configs/atlas_external.yaml`. Cologne3 and Ingolstadt7 at
+offsets 300, 900 and 1500 s, seeds 94101–94103. No training. Native warm-up
+90 s and 30 healthy receiver ticks. Every onset from 30 through 119, lengths
+1–10, loss and four additional seconds of delay. Three sequential randomized
+repetitions per grouped arm. Seed 94104 at offset 1800 for separate healthy
+scaling traces with nine timing rounds. See [generated tables](docs/redesign/warm_v1/report.md).
+All 10,800 impaired cases matched, including traffic metrics. Sensitivity and
+compact matching passed. Full runtime failed. Three distinct first-decision
+points explain all changed windows in the post hoc check. Shared demand,
+active vehicles at cutoff, signal conflict warning and two braking events on
+the longer trace limit interpretation. [Audit and archive](docs/redesign/WARM_FINDINGS.md).
+Raw records in `results/outage_atlas/warm_{ref,grouped,scaling}_001`.
+
 ## Public-network pilot public_001 — 2026-12-14
 
 [Protocol](docs/redesign/EXTERNAL_PROTOCOL.md) 313aa15, runner 4bef4dd,

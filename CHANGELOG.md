@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+- Audited the warmed receiver study from its saved packet and traffic
+  observations. Added reproduction steps, generated case evidence, first
+  decision diagnostics and prior-art comparisons. Preserved the missed
+  end-to-end timing criterion and the longer-trace braking warnings.
+
 - Implemented shared-prefix replay and a segment tree for first incompatible
   counts, plus paired comparisons against the previous interval code.
 

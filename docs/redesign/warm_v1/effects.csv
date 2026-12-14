@@ -1,0 +1,13 @@
+block,mode,cases,changed,distinct_first_ticks,healthy_queue,lower,higher,min_delta,max_delta
+cologne3-300-94101,loss,900,45,1,646,36,9,-14,3
+cologne3-300-94101,delay-4,900,45,1,646,36,9,-14,3
+cologne3-900-94102,loss,900,55,1,726,55,0,-13,0
+cologne3-900-94102,delay-4,900,55,1,726,55,0,-13,0
+cologne3-1500-94103,loss,900,0,0,0,0,0,0,0
+cologne3-1500-94103,delay-4,900,0,0,0,0,0,0,0
+ingolstadt7-300-94101,loss,900,22,1,271,22,0,-14,0
+ingolstadt7-300-94101,delay-4,900,28,1,271,28,0,-14,0
+ingolstadt7-900-94102,loss,900,0,0,24,0,0,0,0
+ingolstadt7-900-94102,delay-4,900,0,0,24,0,0,0,0
+ingolstadt7-1500-94103,loss,900,0,0,281,0,0,0,0
+ingolstadt7-1500-94103,delay-4,900,0,0,281,0,0,0,0

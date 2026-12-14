@@ -1,5 +1,9 @@
 # Outage Atlas — Exact simulation reuse for traffic-signal telemetry interruptions
 
+**Latest follow-up.** The [operating study](WARM_FINDINGS.md) detected
+post-initialization changes on both networks. See the [generated report](warm_v1/report.md)
+for the separate runtime and compact matching results.
+
 **Update after public-network validation.** See the [pilot decision](PUBLIC_FINDINGS.md)
 and [checked results](public_v1/report.md). The timing and utility criteria
 failed. The earlier development decision below records why we ran this pilot.

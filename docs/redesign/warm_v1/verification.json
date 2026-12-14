@@ -1,0 +1,403 @@
+{
+  "sources": {
+    "reference": {
+      "manifest": {
+        "mode": "reference",
+        "commit": "0288787c4ae95632888f8ae2d46bf77019f3a40c",
+        "config": {
+          "periods": [
+            [
+              300,
+              94101
+            ],
+            [
+              900,
+              94102
+            ],
+            [
+              1500,
+              94103
+            ]
+          ],
+          "warmup": 90,
+          "prime": 30,
+          "onsets": 90,
+          "tail": 10,
+          "max_length": 10,
+          "extra_ticks": [
+            0,
+            4
+          ],
+          "minimum_green": 5,
+          "workers": 4,
+          "repeats": 3,
+          "shuffle_seed": 94200,
+          "scaling": {
+            "offset": 1800,
+            "seed": 94104,
+            "horizon": 1710,
+            "limits": [
+              10,
+              60,
+              300,
+              900
+            ],
+            "repeats": 9
+          },
+          "revision": "f1ed9a174f8de41fc9d8689373b836bc882570dc",
+          "networks": {
+            "cologne3": {
+              "light": "360082",
+              "begin": 25200,
+              "sha256": {
+                "LICENSE": "306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6",
+                "cologne3.net.xml": "63784251ef0419b084a92870dd1ca1d7ff6a4e2e0ae925f4e854f46528f8b674",
+                "cologne3.rou.xml": "65b51b62aa1cfe101b43b0c2591158ae3ab613b7075af135414f96c7d06f87fc",
+                "cologne3.sumocfg": "cfd7bd050f991844ac4c569135526c7e1d6b568049eaf7d4992fb9aaf77c64f8"
+              }
+            },
+            "ingolstadt7": {
+              "light": "32564122",
+              "begin": 57600,
+              "sha256": {
+                "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+                "ingolstadt7.net.xml": "dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b",
+                "ingolstadt7.rou.xml": "1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2",
+                "ingolstadt7.sumocfg": "c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72"
+              }
+            }
+          }
+        },
+        "system": "Windows-11-10.0.26300-SP0",
+        "python": "3.14.0",
+        "versions": {
+          "libsumo": "1.27.1",
+          "traci": "1.27.1",
+          "sumolib": "1.27.1",
+          "PyYAML": "6.0.3"
+        },
+        "created": "2026-12-14T08:44:38.771405+00:00",
+        "sources": {
+          "configs/atlas_external.yaml": "5da36aa5f92322157e6f8099182de0582b619a3314fc4a51dc08b8ab8745a914",
+          "configs/atlas_warm.yaml": "9a54803af0c50c74804da1e4d3a59d4c636bb65c6671fc147143c74b7968e745",
+          "scripts/run_external.py": "d98266c78add8d1c60be4d0f963e632bac1cb70dcdc4dd477cf79ebae6d3877e",
+          "scripts/run_warm.py": "0956dde78f210d63f170095be23c64e086b98df1b76baccbbbed4f2d9cba5306",
+          "src/traffic_control/atlas/__init__.py": "72fb5ed2b6eead9afa63f24ba2699af22272e6193a6a8f1da9330c28369ba61a",
+          "src/traffic_control/atlas/corridor.py": "accd8b6a2ef0a7bced68e7f826f004ede3d46cfdb94afa21bb46f6673776953b",
+          "src/traffic_control/atlas/indexed.py": "6b4b62c7ff3886a5863ff317faf93ed701106052165224e9de72b5eae6a848bb",
+          "src/traffic_control/atlas/partition.py": "19b105c051cf14aa44e2c795b704762d7943d720f83c8491329f4ade99b52f19",
+          "src/traffic_control/atlas/pilot.py": "f6180f98b1c0da4dad573c8e414cd2d0348f2b4e6e2ba93650916371a8eefa3f",
+          "src/traffic_control/atlas/public_network.py": "c4a9c6b30aea670949734624c16ae72739d4c21acf200d91aaf4bc0c7ed5f972",
+          "src/traffic_control/atlas/study.py": "def7159cb4dd512184e4b36e5fc95ee971e60b3dafc43a6d3a41158d60a4c97e",
+          "src/traffic_control/atlas/warm.py": "f9bd88065dfd372f701c77c6dd90cdb40add7bd6864e00caa5d45942061ad120"
+        }
+      },
+      "files": 26,
+      "inventory": "c286bb67be5bf6e36ee1e78e5b53a4edf327ad8ddc9b435c2f76daa6e204d3b9",
+      "wall": 399.9640344999789
+    },
+    "grouped": {
+      "manifest": {
+        "mode": "grouped",
+        "commit": "84db114af4d43602669b1d4f3a8aa657e4ec90c2",
+        "config": {
+          "periods": [
+            [
+              300,
+              94101
+            ],
+            [
+              900,
+              94102
+            ],
+            [
+              1500,
+              94103
+            ]
+          ],
+          "warmup": 90,
+          "prime": 30,
+          "onsets": 90,
+          "tail": 10,
+          "max_length": 10,
+          "extra_ticks": [
+            0,
+            4
+          ],
+          "minimum_green": 5,
+          "workers": 4,
+          "repeats": 3,
+          "shuffle_seed": 94200,
+          "scaling": {
+            "offset": 1800,
+            "seed": 94104,
+            "horizon": 1710,
+            "limits": [
+              10,
+              60,
+              300,
+              900
+            ],
+            "repeats": 9
+          },
+          "revision": "f1ed9a174f8de41fc9d8689373b836bc882570dc",
+          "networks": {
+            "cologne3": {
+              "light": "360082",
+              "begin": 25200,
+              "sha256": {
+                "LICENSE": "306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6",
+                "cologne3.net.xml": "63784251ef0419b084a92870dd1ca1d7ff6a4e2e0ae925f4e854f46528f8b674",
+                "cologne3.rou.xml": "65b51b62aa1cfe101b43b0c2591158ae3ab613b7075af135414f96c7d06f87fc",
+                "cologne3.sumocfg": "cfd7bd050f991844ac4c569135526c7e1d6b568049eaf7d4992fb9aaf77c64f8"
+              }
+            },
+            "ingolstadt7": {
+              "light": "32564122",
+              "begin": 57600,
+              "sha256": {
+                "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+                "ingolstadt7.net.xml": "dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b",
+                "ingolstadt7.rou.xml": "1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2",
+                "ingolstadt7.sumocfg": "c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72"
+              }
+            }
+          }
+        },
+        "system": "Windows-11-10.0.26300-SP0",
+        "python": "3.14.0",
+        "versions": {
+          "libsumo": "1.27.1",
+          "traci": "1.27.1",
+          "sumolib": "1.27.1",
+          "PyYAML": "6.0.3"
+        },
+        "created": "2026-12-14T08:51:20.277269+00:00",
+        "sources": {
+          "configs/atlas_external.yaml": "5da36aa5f92322157e6f8099182de0582b619a3314fc4a51dc08b8ab8745a914",
+          "configs/atlas_warm.yaml": "9a54803af0c50c74804da1e4d3a59d4c636bb65c6671fc147143c74b7968e745",
+          "scripts/run_external.py": "d98266c78add8d1c60be4d0f963e632bac1cb70dcdc4dd477cf79ebae6d3877e",
+          "scripts/run_warm.py": "0956dde78f210d63f170095be23c64e086b98df1b76baccbbbed4f2d9cba5306",
+          "scripts/run_warm_grouped.py": "59f240096732bd4aa7daa078d9f8f130b2d09c09c12964e1b9e7e912619632f8",
+          "scripts/run_warm_scaling.py": "aac4aad3aeffed19f4dc7a4656936bf3347a3d98d256565273aba5fe80a165c7",
+          "src/traffic_control/atlas/__init__.py": "72fb5ed2b6eead9afa63f24ba2699af22272e6193a6a8f1da9330c28369ba61a",
+          "src/traffic_control/atlas/corridor.py": "accd8b6a2ef0a7bced68e7f826f004ede3d46cfdb94afa21bb46f6673776953b",
+          "src/traffic_control/atlas/indexed.py": "6b4b62c7ff3886a5863ff317faf93ed701106052165224e9de72b5eae6a848bb",
+          "src/traffic_control/atlas/partition.py": "19b105c051cf14aa44e2c795b704762d7943d720f83c8491329f4ade99b52f19",
+          "src/traffic_control/atlas/pilot.py": "f6180f98b1c0da4dad573c8e414cd2d0348f2b4e6e2ba93650916371a8eefa3f",
+          "src/traffic_control/atlas/public_network.py": "c4a9c6b30aea670949734624c16ae72739d4c21acf200d91aaf4bc0c7ed5f972",
+          "src/traffic_control/atlas/ranges.py": "3a14c9bf6470d09b1eb122f20bcbf1686bf99d98590ffbb0a9aca89a7ac76e78",
+          "src/traffic_control/atlas/study.py": "def7159cb4dd512184e4b36e5fc95ee971e60b3dafc43a6d3a41158d60a4c97e",
+          "src/traffic_control/atlas/warm.py": "f9bd88065dfd372f701c77c6dd90cdb40add7bd6864e00caa5d45942061ad120",
+          "src/traffic_control/atlas/warm_compare.py": "c9d64ff5751a9d976f4e92c9016d29f668fb9d20d51dc5b35a6f4f68e120202e"
+        }
+      },
+      "files": 116,
+      "inventory": "91da083596aa314ba5f325a50dcaf0e9b04816ee117f6590323fced1105b8ece",
+      "wall": 14.968719299999066
+    },
+    "scaling": {
+      "manifest": {
+        "mode": "scaling",
+        "commit": "84db114af4d43602669b1d4f3a8aa657e4ec90c2",
+        "config": {
+          "periods": [
+            [
+              300,
+              94101
+            ],
+            [
+              900,
+              94102
+            ],
+            [
+              1500,
+              94103
+            ]
+          ],
+          "warmup": 90,
+          "prime": 30,
+          "onsets": 90,
+          "tail": 10,
+          "max_length": 10,
+          "extra_ticks": [
+            0,
+            4
+          ],
+          "minimum_green": 5,
+          "workers": 4,
+          "repeats": 3,
+          "shuffle_seed": 94200,
+          "scaling": {
+            "offset": 1800,
+            "seed": 94104,
+            "horizon": 1710,
+            "limits": [
+              10,
+              60,
+              300,
+              900
+            ],
+            "repeats": 9
+          },
+          "revision": "f1ed9a174f8de41fc9d8689373b836bc882570dc",
+          "networks": {
+            "cologne3": {
+              "light": "360082",
+              "begin": 25200,
+              "sha256": {
+                "LICENSE": "306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6",
+                "cologne3.net.xml": "63784251ef0419b084a92870dd1ca1d7ff6a4e2e0ae925f4e854f46528f8b674",
+                "cologne3.rou.xml": "65b51b62aa1cfe101b43b0c2591158ae3ab613b7075af135414f96c7d06f87fc",
+                "cologne3.sumocfg": "cfd7bd050f991844ac4c569135526c7e1d6b568049eaf7d4992fb9aaf77c64f8"
+              }
+            },
+            "ingolstadt7": {
+              "light": "32564122",
+              "begin": 57600,
+              "sha256": {
+                "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+                "ingolstadt7.net.xml": "dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b",
+                "ingolstadt7.rou.xml": "1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2",
+                "ingolstadt7.sumocfg": "c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72"
+              }
+            }
+          }
+        },
+        "system": "Windows-11-10.0.26300-SP0",
+        "python": "3.14.0",
+        "versions": {
+          "libsumo": "1.27.1",
+          "traci": "1.27.1",
+          "sumolib": "1.27.1",
+          "PyYAML": "6.0.3"
+        },
+        "created": "2026-12-14T08:51:37.185741+00:00",
+        "sources": {
+          "configs/atlas_external.yaml": "5da36aa5f92322157e6f8099182de0582b619a3314fc4a51dc08b8ab8745a914",
+          "configs/atlas_warm.yaml": "9a54803af0c50c74804da1e4d3a59d4c636bb65c6671fc147143c74b7968e745",
+          "scripts/run_external.py": "d98266c78add8d1c60be4d0f963e632bac1cb70dcdc4dd477cf79ebae6d3877e",
+          "scripts/run_warm.py": "0956dde78f210d63f170095be23c64e086b98df1b76baccbbbed4f2d9cba5306",
+          "scripts/run_warm_grouped.py": "59f240096732bd4aa7daa078d9f8f130b2d09c09c12964e1b9e7e912619632f8",
+          "scripts/run_warm_scaling.py": "aac4aad3aeffed19f4dc7a4656936bf3347a3d98d256565273aba5fe80a165c7",
+          "src/traffic_control/atlas/__init__.py": "72fb5ed2b6eead9afa63f24ba2699af22272e6193a6a8f1da9330c28369ba61a",
+          "src/traffic_control/atlas/corridor.py": "accd8b6a2ef0a7bced68e7f826f004ede3d46cfdb94afa21bb46f6673776953b",
+          "src/traffic_control/atlas/indexed.py": "6b4b62c7ff3886a5863ff317faf93ed701106052165224e9de72b5eae6a848bb",
+          "src/traffic_control/atlas/partition.py": "19b105c051cf14aa44e2c795b704762d7943d720f83c8491329f4ade99b52f19",
+          "src/traffic_control/atlas/pilot.py": "f6180f98b1c0da4dad573c8e414cd2d0348f2b4e6e2ba93650916371a8eefa3f",
+          "src/traffic_control/atlas/public_network.py": "c4a9c6b30aea670949734624c16ae72739d4c21acf200d91aaf4bc0c7ed5f972",
+          "src/traffic_control/atlas/ranges.py": "3a14c9bf6470d09b1eb122f20bcbf1686bf99d98590ffbb0a9aca89a7ac76e78",
+          "src/traffic_control/atlas/study.py": "def7159cb4dd512184e4b36e5fc95ee971e60b3dafc43a6d3a41158d60a4c97e",
+          "src/traffic_control/atlas/warm.py": "f9bd88065dfd372f701c77c6dd90cdb40add7bd6864e00caa5d45942061ad120",
+          "src/traffic_control/atlas/warm_compare.py": "c9d64ff5751a9d976f4e92c9016d29f668fb9d20d51dc5b35a6f4f68e120202e"
+        }
+      },
+      "files": 4,
+      "inventory": "1815b8006b8caf6cc7b52e2313d887c6831db4dca043887f0611106f8c58c33f",
+      "wall": 10.128010400017956
+    }
+  },
+  "sensitivity": true,
+  "runtime": {
+    "cities": {
+      "cologne3": {
+        "prefix": 0.6625500999798533,
+        "atlas": 0.6623248000105377,
+        "tree": 0.6588962999521755
+      },
+      "ingolstadt7": {
+        "prefix": 0.8157016000186559,
+        "atlas": 0.905143300013151,
+        "tree": 0.8501868000021204
+      }
+    },
+    "pooled": {
+      "prefix": 1.4782516999985091,
+      "atlas": 1.5674681000236887,
+      "tree": 1.509083099954296
+    },
+    "passed": false
+  },
+  "scaling": {
+    "10": {
+      "cities": {
+        "cologne3": {
+          "prefix": 0.006284300005063415,
+          "atlas": 0.012280399998417124,
+          "tree": 0.006829700025264174
+        },
+        "ingolstadt7": {
+          "prefix": 0.005848500004503876,
+          "atlas": 0.010504300007596612,
+          "tree": 0.005982100003166124
+        }
+      },
+      "pooled": {
+        "prefix": 0.01213280000956729,
+        "atlas": 0.022784700006013736,
+        "tree": 0.012811800028430298
+      },
+      "passed": false
+    },
+    "60": {
+      "cities": {
+        "cologne3": {
+          "prefix": 0.01857949999975972,
+          "atlas": 0.041344799974467605,
+          "tree": 0.007131199992727488
+        },
+        "ingolstadt7": {
+          "prefix": 0.017059500009054318,
+          "atlas": 0.03363220000755973,
+          "tree": 0.006060899992007762
+        }
+      },
+      "pooled": {
+        "prefix": 0.03563900000881404,
+        "atlas": 0.07497699998202734,
+        "tree": 0.01319209998473525
+      },
+      "passed": true
+    },
+    "300": {
+      "cities": {
+        "cologne3": {
+          "prefix": 0.05021060002036393,
+          "atlas": 0.10165879997657612,
+          "tree": 0.005555500014452264
+        },
+        "ingolstadt7": {
+          "prefix": 0.05268890000297688,
+          "atlas": 0.10760800002026372,
+          "tree": 0.005172999983187765
+        }
+      },
+      "pooled": {
+        "prefix": 0.1028995000233408,
+        "atlas": 0.20926679999683984,
+        "tree": 0.010728499997640029
+      },
+      "passed": true
+    },
+    "900": {
+      "cities": {
+        "cologne3": {
+          "prefix": 0.056707599986111745,
+          "atlas": 0.12042630001087673,
+          "tree": 0.00361520002479665
+        },
+        "ingolstadt7": {
+          "prefix": 0.07722320000175387,
+          "atlas": 0.16046099999221042,
+          "tree": 0.0032368999964091927
+        }
+      },
+      "pooled": {
+        "prefix": 0.1339307999878656,
+        "atlas": 0.28088730000308715,
+        "tree": 0.0068521000212058425
+      },
+      "passed": true
+    }
+  }
+}

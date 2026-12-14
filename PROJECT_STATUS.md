@@ -6,8 +6,11 @@ Separate redesign on `codex/outage-atlas` (2026-12-14). The
 [Outage Atlas prototype](docs/redesign/README.md) passed its development
 comparison and standalone reproduction. The [public network pilot](docs/redesign/PUBLIC_FINDINGS.md)
 passed exhaustive correctness checks and failed both research criteria.
-117 tests passed via `python -m pytest -q` and compilation passed.
-Next decision concerns a separate warm-cache study on held-out periods.
+The [operating follow-up](docs/redesign/WARM_FINDINGS.md) passed exhaustive
+recovery, sensitivity and compact matching checks. It missed the full
+runtime criterion. 126 tests passed via `python -m pytest -q` and compilation
+passed. Raw archive restored locally. Independent replication is pending.
+Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining
 sections describe the archived project.
 
