@@ -1,0 +1,50 @@
+seed: 97501
+warmup: 0
+prime: 6
+onsets: 8
+tail: 18
+max_length: 8
+extra_ticks: [0, 4]
+minimum_green: 5
+controller: extend
+extension_seconds: 4
+first_green: 12
+light: X
+repeats: 1
+shuffle_seed: 97502
+profiles:
+  falling: {served: true, early: 2, late: 0}
+  tie: {served: true, early: 0, late: 1}
+  rising: {served: true, early: 0, late: 2}
+  inactive: {served: false, early: 0, late: 2}
+traffic:
+  background_positions: [30, 50]
+  background_distance: 8.5
+  persistent_position: 10
+  late_depart: 9
+  served_depart: 10
+  opposed_depart: 12
+  approach_position: 134
+scaling:
+  seed: 97503
+  horizon: 1710
+  first_start: 30
+  last_start: 810
+  limits: [10, 60, 300, 900]
+  repeats: 9
+  memory_repeats: 3
+  traces: [cologne3, ingolstadt7, insensitive, alternating]
+trace_sha256:
+  alternating: 79d2e642dbfce3f33888bcc6eaea5f6a497121dc7a89da39ca6710140865bc16
+  cologne3: 7627c46d5c47b788ec0cef67f4c66dcc5f5832916167add75c8b078d16d1c244
+  ingolstadt7: 6c52f8ffcfae0f85181ae7e704f2056639d811ef00ffd0384444e35234620392
+  insensitive: 68fb22e9f8ca55a4aaf3e732b5b5bcf5e21d520e9985fed7753ecbe4b271a980
+xml_sha256:
+  edges.xml: 1ef93fd41d5ea3d8282866caeb63efb990357a9d0bb7fcd9c30aca2d54e10321
+  falling.rou.xml: 7614f059a8e28767431e4abb96d6ccda19e68400b12a962e11b96daea15b7f37
+  inactive.rou.xml: 3ce0cdda68e65b6dd149f7ab6cd950bae027529ec92de8b8482d9c94ae054092
+  links.xml: 736318114377eba0e87fc8064649215ac424f6f16640202006404afdfb6267c5
+  nodes.xml: 9cf56fe60768d7d4db4486c388319c891a36502e45568c14d913f8c4c00e42e9
+  rising.rou.xml: f6751d65c6ca95502346eb365b12ddfb3ca876efa561f10ec82e4f4fd5dd1391
+  road.net.xml: 286242605633d07ae2b40a5ae93841e9b0cf79f99714b4a4d4b77794755bb955
+  tie.rou.xml: c63fb229f6eb7c7fb48b0f49cb5e35e6eaafa948c1bc483e191df07d1b6b68fb

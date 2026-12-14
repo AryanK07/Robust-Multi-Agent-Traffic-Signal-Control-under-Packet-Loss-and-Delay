@@ -18,8 +18,8 @@ Week 1 completed the [targeted literature review](docs/redesign/PRIOR_ART.md)
 and [formal analysis](docs/redesign/FORMAL_ANALYSIS.md). Retrospective
 checks matched first differences for all 138,600 archived duration pairs.
 139 tests passed via `python -m pytest -q` and compilation passed.
-The next proposed stage is a bounded validation of extension behavior
-and fixed-onset matching cost. No new campaign has started.
+Week 2 uses the [boundary protocol](docs/redesign/BOUNDARY_PROTOCOL.md)
+for extension behavior and fixed-onset matching costs.
 Raw archives restored locally. Independent investigator review is pending.
 Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining

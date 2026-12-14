@@ -83,6 +83,11 @@ METHODS = ("prefix", "atlas", "tree")
 
 def bands(trace, starts, extras, limit, method):
     """Compute every onset/mode band, including length zero if compatible."""
+    return prepare_bands(trace, starts, extras, limit, method)()
+
+
+def prepare_bands(trace, starts, extras, limit, method):
+    """Build one index and return a repeatable query over a fixed grid."""
     starts, extras = tuple(starts), tuple(extras)
     if method not in METHODS or not starts or not extras:
         raise ValueError("invalid query")
@@ -94,12 +99,17 @@ def bands(trace, starts, extras, limit, method):
         Burst(0, 0, d)
     idx = Index(trace)
     if method == "atlas":
-        return {(s, d): idx.band(s, d, limit) for s in starts for d in extras}
+        return lambda: {(s, d): idx.band(s, d, limit) for s in starts for d in extras}
     samples = [f.sample for f in trace]
     limits = [allowed(f) for f in trace]
+    tree, shifted = None, {}
     if method == "tree":
         tree = ThresholdTree(limits)
         shifted = {d: _shift_failures(samples, limits, d) for d in extras if 0 < d < limit}
+    return lambda: _query(idx, starts, extras, limit, method, samples, limits, tree, shifted)
+
+
+def _query(idx, starts, extras, limit, method, samples, limits, tree, shifted):
     result = {}
     for s in starts:
         end = s+limit

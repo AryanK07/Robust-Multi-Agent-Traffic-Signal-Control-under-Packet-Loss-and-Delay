@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Specified extension boundary cases and fixed-onset matching measurements.
+  Separated index construction from queries while retaining the bands interface.
+
 - Documented the scope of the single-burst characterization, prior methods,
   complexity and failure examples. Added a longest-duration diagnostic and
   verified its predicted class boundaries against archived sequences.
