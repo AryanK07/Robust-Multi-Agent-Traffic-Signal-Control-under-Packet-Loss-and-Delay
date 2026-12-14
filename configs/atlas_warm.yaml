@@ -1,0 +1,21 @@
+# Offline follow-up. Reuse only the pinned network metadata from atlas_external.yaml.
+periods:
+  - [300, 94101]
+  - [900, 94102]
+  - [1500, 94103]
+warmup: 90
+prime: 30
+onsets: 90
+tail: 10
+max_length: 10
+extra_ticks: [0, 4]
+minimum_green: 5
+workers: 4
+repeats: 3
+shuffle_seed: 94200
+scaling:
+  offset: 1800
+  seed: 94104
+  horizon: 1710
+  limits: [10, 60, 300, 900]
+  repeats: 9
