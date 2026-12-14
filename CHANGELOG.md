@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Checked the candidate from a fresh GitHub clone. Preserved the repeat
+  separately, tested agreement and recorded the short-cap timing reversal.
+  Reviewed intended claims and venue requirements.
+
 - Added an Outage Atlas review candidate with an isolated dependency lock,
   archived outputs, offline verification, generated figures and manual checks.
 

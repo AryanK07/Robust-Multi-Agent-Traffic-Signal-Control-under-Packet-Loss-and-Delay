@@ -1,8 +1,10 @@
 """The release verifier must detect changed evidence and refuse existing outputs."""
 
 import gzip
+import hashlib
 import json
 from pathlib import Path
+import zipfile
 
 import pytest
 
@@ -54,3 +56,22 @@ def test_release_figures_render(monkeypatch, tmp_path):
         assert (output/f"{figure}.png").read_bytes().startswith(b"\x89PNG")
     with pytest.raises(FileExistsError):
         generate(root/"docs/redesign", output)
+
+
+def test_clean_clone_repetition(review, tmp_path):
+    from check_boundary import audit
+
+    archive = review.DOCS/"review_v1/clean_run.zip"
+    assert hashlib.sha256(archive.read_bytes()).hexdigest() == (
+        "70d1de177f588041619f2fbf4c2f72516ed086dede59418cd6d96219336f255c")
+    with zipfile.ZipFile(archive) as bundle:
+        bundle.extractall(tmp_path)
+    output = tmp_path/"checked"
+    audit(tmp_path/"rc1_physical", tmp_path/"rc1_fixed", output)
+    original = review.DOCS/"boundary_v1"
+    review.compare(original/"cases.csv", output/"cases.csv")
+    first = json.loads((original/"audit.json").read_bytes())
+    repeat = json.loads((output/"audit.json").read_bytes())
+    assert first["profiles"] == repeat["profiles"]
+    assert first["criterion"]["passed"] == repeat["criterion"]["passed"]
+    assert repeat["commit"] == "5ae7aadc7c6a9b98ab19baafe7bb248d752ce00d"

@@ -4,6 +4,10 @@
 
 [Review candidate and reproducibility commands](RELEASE.md) · [Investigator worksheet](REVIEW_PACKET.md)
 
+**Week 3 findings.** [Clean checkout verification](CLEAN_REVIEW.md) ·
+[Venue and claim assessment](VENUE_REVIEW.md). The short-cap timing
+ranking varied in the repeat. The long-cap compact criterion repeated.
+
 **Week 2 findings.** The [boundary study](BOUNDARY_FINDINGS.md) exercised
 both extension directions on a designed crossing and measured the cost
 of matching on fixed inputs. [Generated results](boundary_v1/report.md)

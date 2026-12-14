@@ -13,6 +13,9 @@ validation and drafting schedule.
 [Outage Atlas review candidate](docs/redesign/RELEASE.md) ·
 [Independent review worksheet](docs/redesign/REVIEW_PACKET.md)
 
+[Clean checkout verification](docs/redesign/CLEAN_REVIEW.md) ·
+[Venue and claim review](docs/redesign/VENUE_REVIEW.md)
+
 [Extension boundary checks and fixed-onset timing](docs/redesign/BOUNDARY_FINDINGS.md) ·
 [Generated results](docs/redesign/boundary_v1/report.md)
 

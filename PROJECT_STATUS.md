@@ -20,10 +20,12 @@ checks matched first differences for all 138,600 archived duration pairs.
 Week 2 completed [extension and fixed-onset checks](docs/redesign/BOUNDARY_FINDINGS.md)
 at runner commit `873dd68`. All 516 records matched. The long compact
 timing criterion passed. Short city queries favored prefix replay.
-152 tests passed via `python -m pytest -q` and compilation passed.
-Week 3 has a [review candidate](docs/redesign/RELEASE.md) and an
-[investigator worksheet](docs/redesign/REVIEW_PACKET.md). Clean checkout
-verification and venue review are in progress.
+Week 3 completed [clean verification](docs/redesign/CLEAN_REVIEW.md)
+of candidate `5ae7aad` with 156 tests and a successful compilation.
+The final suite including the saved repeat passed all 157 tests.
+The [venue review](docs/redesign/VENUE_REVIEW.md) recommends SIMULATION
+as a provisional target for a human-led methods draft after approval.
+The [investigator worksheet](docs/redesign/REVIEW_PACKET.md) is available.
 Raw archives restored locally. Independent investigator review is pending.
 Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining

@@ -1,5 +1,17 @@
 # Experiment Log
 
+## Outage Atlas rc1_physical and rc1_fixed — 2026-12-14
+
+Fresh GitHub clone at `5ae7aadc7c6a9b98ab19baafe7bb248d752ce00d`.
+Same [configuration](configs/atlas_boundary.yaml) and [protocol](docs/redesign/BOUNDARY_PROTOCOL.md)
+as boundary_001 and fixed_001. No training. Two-junction SUMO crossing,
+32 ticks, four profiles, loss and four-tick delay, seeds 97501 and 97502.
+Fixed healthy traces and analytical workloads, order seed 97503.
+All 516 case records and 2,304 duration comparisons matched. The 576
+trials repeated the long compact criterion. The ordering reversed for
+Cologne at ten ticks. Same host and workload, no additional traffic days.
+See the [repeat and archive](docs/redesign/CLEAN_REVIEW.md).
+
 ## Outage Atlas boundary_001 and fixed_001 — 2026-12-14
 
 Runner `873dd688ce0999b9236942cdaf7a2d32ed20b7bc` ·

@@ -38,11 +38,15 @@ Completed under the [locked protocol](BOUNDARY_PROTOCOL.md). See the [findings a
 
 ## Week 3 — Audit the evidence and decide on Phase 12
 
-- [ ] Build a release candidate with an environment lock, benchmark retrieval and licensing notes, a short example, full audit commands and generated figures linked to their source records. Verify on a clean checkout. Preserve warnings and failed criteria in the release notes.
-- [ ] Prepare a review packet for another investigator. Include two small cases for manual checking, a trace that changes decisions and a counterexample outside the assumptions. Record whether independent review occurred. An automated rerun is a separate form of evidence.
-- [ ] Select a target venue by comparing scope and recent papers in simulation methods, intelligent transportation and software verification. Verify its current submission rules. Match each intended claim to a proof, result or explicit limitation.
+Completed the [clean checkout review](CLEAN_REVIEW.md), [investigator packet](REVIEW_PACKET.md) and [venue assessment](VENUE_REVIEW.md). No outside investigator has reviewed the work yet.
+
+- [x] Build a release candidate with an environment lock, benchmark retrieval and licensing notes, a short example, full audit commands and generated figures linked to their source records. Verify on a clean checkout. Preserve warnings and failed criteria in the release notes.
+- [x] Prepare a review packet for another investigator. Include two small cases for manual checking, a trace that changes decisions and a counterexample outside the assumptions. Record whether independent review occurred. An automated rerun is a separate form of evidence.
+- [x] Select a target venue by comparing scope and recent papers in simulation methods, intelligent transportation and software verification. Verify its current submission rules. Match each intended claim to a proof, result or explicit limitation.
 
 **Stop rule.** After this bounded pass, recommend drafting if the contribution is distinct, the supported cases pass checks and the evidence can be regenerated. If a material correctness issue remains, isolate it. If only generality or speed is limited, narrow the claim and report the limitation. Avoid repeated campaigns aimed at obtaining a favorable result.
+
+**Outcome.** Recommend a human-led methods draft for SIMULATION after explicit approval. The original and repeated long-cap criteria passed. Short-cap ordering varied and complete evaluation missed the runtime target. Literature priority and external validity remain open.
 
 ## Weeks 4–5 — Phase 12, after explicit approval
 
