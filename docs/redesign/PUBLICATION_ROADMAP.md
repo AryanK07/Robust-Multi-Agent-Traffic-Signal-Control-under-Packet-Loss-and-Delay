@@ -26,13 +26,15 @@ Completed for the current scope. [Prior-art review and search record](PRIOR_ART.
 
 ## Week 2 — Resolve the main technical uncertainty
 
-Before any new runs, record a separate protocol, budget, input hashes, seeds and stopping rule. Preserve every existing campaign. The following is a proposed bounded validation, subject to approval.
+Completed under the [locked protocol](BOUNDARY_PROTOCOL.md). See the [findings and reproduction instructions](BOUNDARY_FINDINGS.md).
 
-- [ ] Construct a small deterministic SUMO fixture with an eligible green extension, a positive threshold and a populated cache. Include counts below, equal to and above the threshold. Test a granted extension, a prevented extension, phase lockout, loss, delay and recovery ties. Retain an inactive control.
-- [ ] Compare exhaustive packet delivery with shared-prefix replay, pilot Atlas and the tree. Check accepted timer changes, phase readback, first divergence, interval membership, traffic digests and class counts. Preserve any failing trace.
-- [ ] Stress the computational claim using a fixed set of onsets across duration caps, including low and high decision sensitivity. Compare identical outputs. Measure index construction, matching, memory and expanded reporting separately. The previous scaling study admitted fewer starts at longer caps. Keep its reported results unchanged.
+- [x] Construct a small deterministic SUMO fixture with an eligible green extension, a positive threshold and a populated cache. Include counts below, equal to and above the threshold. Test a granted extension, a prevented extension, phase lockout, loss, delay and recovery ties. Retain an inactive control.
+- [x] Compare exhaustive packet delivery with shared-prefix replay, pilot Atlas and the tree. Check accepted timer changes, phase readback, first divergence, interval membership, traffic digests and class counts. Preserve any failing trace.
+- [x] Stress the computational claim using a fixed set of onsets across duration caps, including low and high decision sensitivity. Compare identical outputs. Measure index construction, matching, memory and expanded reporting separately. The previous scaling study admitted fewer starts at longer caps. Keep its reported results unchanged.
 
 **Decision.** Require zero discrepancies for every supported case. Investigate any mismatch before relying on the affected result. If the fixture is inactive, record that limit and omit a claim of changed-extension recovery. A designed fixture establishes mechanism coverage only. A speed win is not a prerequisite for reporting a correct method.
+
+**Outcome.** All 516 cases and 2,304 pair predictions matched. Both extension directions occurred on the designed fixture. The tree passed the long-window compact criterion and cost more time than prefix replay at the shortest city cap. Proceed to the evidence audit.
 
 ## Week 3 — Audit the evidence and decide on Phase 12
 

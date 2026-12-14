@@ -1,5 +1,25 @@
 # Experiment Log
 
+## Outage Atlas boundary_001 and fixed_001 — 2026-12-14
+
+Runner `873dd688ce0999b9236942cdaf7a2d32ed20b7bc` ·
+[Protocol](docs/redesign/BOUNDARY_PROTOCOL.md) · [Configuration](configs/atlas_boundary.yaml) ·
+[Results and limitations](docs/redesign/BOUNDARY_FINDINGS.md).
+
+- No training. Two SUMO junctions, 32 ticks, four engineered profiles,
+  seed 97501, shuffled grouping order 97502. Six priming ticks followed
+  by eight possible onsets with lengths 1–8, loss or four-second delay.
+  All three methods recovered all 516 records in seven resets each.
+  Of 512 impaired windows, 150 changed a decision at one designed deadline.
+  All 2,304 duration pair predictions matched.
+- Matching on archived city frames (94104) and two constructed workloads,
+  order seed 97503. All 576 trials matched direct checks. The 900-tick
+  compact criterion passed. Both cities favored prefix replay at ten ticks.
+  No long impaired city runs or end-to-end speed conclusion.
+- The [archive](docs/redesign/boundary_v1/evidence.zip) retains the original
+  manifests, input files, measurements and logs, including an optional
+  PyArrow compatibility warning. All published outputs regenerated exactly.
+
 ## Retrospective duration comparison — 2026-12-14
 
 No new simulation. The [checker](scripts/check_duration.py) reads

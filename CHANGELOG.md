@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Verified extension recovery and fixed-onset timing. Preserved the two
+  run directories and logs in a small archive with a tested report rebuild.
+
 - Specified extension boundary cases and fixed-onset matching measurements.
   Separated index construction from queries while retaining the bands interface.
 

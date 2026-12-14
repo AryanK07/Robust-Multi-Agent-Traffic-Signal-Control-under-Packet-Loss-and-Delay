@@ -2,12 +2,16 @@
 
 **[Publication roadmap](PUBLICATION_ROADMAP.md)** · Current scope, evidence limits and the proposed Phase 12 decision.
 
+**Week 2 findings.** The [boundary study](BOUNDARY_FINDINGS.md) exercised
+both extension directions on a designed crossing and measured the cost
+of matching on fixed inputs. [Generated results](boundary_v1/report.md)
+
 **Week 1 findings.** Read the [prior-art comparison](PRIOR_ART.md) and
 [technical note](FORMAL_ANALYSIS.md). A longest burst identifies where
 duration classes split at a fixed onset and fault mode. The archived
 comparison is retrospective and supplies no new traffic measurements.
 
-**Latest follow-up.** The [transfer test](TRANSFER_FINDINGS.md) recovered
+**Public-network follow-up.** The [transfer test](TRANSFER_FINDINGS.md) recovered
 all outcomes but failed the sensitivity criterion across controllers.
 The earlier [cross-machine reproduction](REPRODUCTION_RESULT.md) matched.
 

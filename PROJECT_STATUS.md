@@ -17,9 +17,11 @@ recovery but failed sensitivity across both controllers and cities.
 Week 1 completed the [targeted literature review](docs/redesign/PRIOR_ART.md)
 and [formal analysis](docs/redesign/FORMAL_ANALYSIS.md). Retrospective
 checks matched first differences for all 138,600 archived duration pairs.
-139 tests passed via `python -m pytest -q` and compilation passed.
-Week 2 uses the [boundary protocol](docs/redesign/BOUNDARY_PROTOCOL.md)
-for extension behavior and fixed-onset matching costs.
+Week 2 completed [extension and fixed-onset checks](docs/redesign/BOUNDARY_FINDINGS.md)
+at runner commit `873dd68`. All 516 records matched. The long compact
+timing criterion passed. Short city queries favored prefix replay.
+152 tests passed via `python -m pytest -q` and compilation passed.
+Week 3 covers release verification, investigator review materials and venue fit.
 Raw archives restored locally. Independent investigator review is pending.
 Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining

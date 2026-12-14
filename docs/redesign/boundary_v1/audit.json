@@ -1,0 +1,185 @@
+{
+  "commit": "873dd688ce0999b9236942cdaf7a2d32ed20b7bc",
+  "inventories": {
+    "physical": "f037fc21fe499061ab28aa01b7a6a066f5b9b782233ba4b84459d50a6953cd7b",
+    "fixed": "48861e89fae41daa47594004a07072346835821a98c926045693c141e353b19f"
+  },
+  "profiles": {
+    "falling": {
+      "cases": 129,
+      "classes": 2,
+      "distinct_ties": 2,
+      "changed": {
+        "loss": 25,
+        "delay": 25
+      },
+      "durations": {
+        "groups": 16,
+        "pairs": 576,
+        "unequal_pairs": 180,
+        "groups_by_cut_count": {
+          "0": 6,
+          "1": 10
+        },
+        "nonempty_cuts": {
+          "6-0": [
+            5
+          ],
+          "6-4": [
+            5
+          ],
+          "7-0": [
+            4
+          ],
+          "7-4": [
+            4
+          ],
+          "8-0": [
+            3
+          ],
+          "8-4": [
+            3
+          ],
+          "9-0": [
+            2
+          ],
+          "9-4": [
+            2
+          ],
+          "10-0": [
+            1
+          ],
+          "10-4": [
+            1
+          ]
+        }
+      }
+    },
+    "tie": {
+      "cases": 129,
+      "classes": 2,
+      "distinct_ties": 2,
+      "changed": {
+        "loss": 25,
+        "delay": 25
+      },
+      "durations": {
+        "groups": 16,
+        "pairs": 576,
+        "unequal_pairs": 180,
+        "groups_by_cut_count": {
+          "0": 6,
+          "1": 10
+        },
+        "nonempty_cuts": {
+          "6-0": [
+            5
+          ],
+          "6-4": [
+            5
+          ],
+          "7-0": [
+            4
+          ],
+          "7-4": [
+            4
+          ],
+          "8-0": [
+            3
+          ],
+          "8-4": [
+            3
+          ],
+          "9-0": [
+            2
+          ],
+          "9-4": [
+            2
+          ],
+          "10-0": [
+            1
+          ],
+          "10-4": [
+            1
+          ]
+        }
+      }
+    },
+    "rising": {
+      "cases": 129,
+      "classes": 2,
+      "distinct_ties": 2,
+      "changed": {
+        "loss": 25,
+        "delay": 25
+      },
+      "durations": {
+        "groups": 16,
+        "pairs": 576,
+        "unequal_pairs": 180,
+        "groups_by_cut_count": {
+          "0": 6,
+          "1": 10
+        },
+        "nonempty_cuts": {
+          "6-0": [
+            5
+          ],
+          "6-4": [
+            5
+          ],
+          "7-0": [
+            4
+          ],
+          "7-4": [
+            4
+          ],
+          "8-0": [
+            3
+          ],
+          "8-4": [
+            3
+          ],
+          "9-0": [
+            2
+          ],
+          "9-4": [
+            2
+          ],
+          "10-0": [
+            1
+          ],
+          "10-4": [
+            1
+          ]
+        }
+      }
+    },
+    "inactive": {
+      "cases": 129,
+      "classes": 1,
+      "distinct_ties": 2,
+      "changed": {
+        "loss": 0,
+        "delay": 0
+      },
+      "durations": {
+        "groups": 16,
+        "pairs": 576,
+        "unequal_pairs": 0,
+        "groups_by_cut_count": {
+          "0": 16
+        },
+        "nonempty_cuts": {}
+      }
+    }
+  },
+  "criterion": {
+    "summed_city_medians_ns": {
+      "prefix": 141964400,
+      "atlas": 293402000,
+      "tree": 12778200
+    },
+    "passed": true
+  }
+}
