@@ -1,0 +1,30 @@
+# Public geometry pilot. Time units are one-second ticks after scenario begin.
+revision: f1ed9a174f8de41fc9d8689373b836bc882570dc
+networks:
+  cologne3:
+    light: "360082"
+    begin: 25200
+    sha256:
+      LICENSE: 306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6
+      cologne3.net.xml: 63784251ef0419b084a92870dd1ca1d7ff6a4e2e0ae925f4e854f46528f8b674
+      cologne3.rou.xml: 65b51b62aa1cfe101b43b0c2591158ae3ab613b7075af135414f96c7d06f87fc
+      cologne3.sumocfg: cfd7bd050f991844ac4c569135526c7e1d6b568049eaf7d4992fb9aaf77c64f8
+  ingolstadt7:
+    light: "32564122"
+    begin: 57600
+    sha256:
+      LICENSE: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+      ingolstadt7.net.xml: dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b
+      ingolstadt7.rou.xml: 1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2
+      ingolstadt7.sumocfg: c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72
+seeds: [83101, 83102, 83103]
+shuffle_seed: 83200
+warmup: 60
+horizon: 140
+minimum_green: 5
+starts: [0, 20, 40, 60, 80, 100]
+max_length: 10
+extra_ticks: [0, 4]
+timing_rounds: 3
+dense_limit: 60
+dense_rounds: 5
