@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Added an opt-in single green extension and a separate transfer runner
+  under the frozen design in `f330f9a`. Preserved the earlier cut rule.
+
 - Audited the warmed receiver study from its saved packet and traffic
   observations. Added reproduction steps, generated case evidence, first
   decision diagnostics and prior-art comparisons. Preserved the missed

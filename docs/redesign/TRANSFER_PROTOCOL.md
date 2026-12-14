@@ -22,3 +22,12 @@ This is an opposing decision at a different eligible instant. It uses the same a
 Freeze before observing new traffic. First run all references with up to eight independent processes. Independently run the three existing grouping methods once each in seeded order, without access to oracle outputs. Preserve traces, case maps, interval assignments, simulator observations, warnings and versions. No new runtime superiority test. Count calls per method and separately report how many healthy actions each controller actually takes. A full comparison requires **zero discrepancies** in recovered actions, phase/lane/event digests, queue exposure, counts, and all bands and classes. Verify recorded decisions with an independently reconstructed delivery schedule. One representative per action class per block is required.
 
 Separately ask whether both controllers have at least one changed action under an operating interruption in **each** city. Count and retain null blocks. If a controller never acts or never changes, distinguish inactive operation or trivial recovery from evidence of nontrivial transfer. Report affected windows by mode, distinct block/tick first divergences, queue exposure change direction and range, and eligible ticks with altered input. Timing repeats and related windows do not support independent probability estimates. No assertion of controller superiority, field benefit, publication readiness or novelty.
+
+## Run the locked design
+
+Protocol commit `f330f9a`. Use the existing research environment and fresh output names. The original mode remains the default in the shared SUMO adapter. The new opt-in mode uses the opposite strict comparison and an explicit remaining-time target. The boolean comparison direction in a frame selects the inequality, while the native phase comes from SUMO.
+
+```powershell
+python scripts/run_external.py --fetch
+python scripts/run_transfer.py --output results/outage_atlas/transfer_001 2> results/outage_atlas/transfer_001.stderr.log
+```

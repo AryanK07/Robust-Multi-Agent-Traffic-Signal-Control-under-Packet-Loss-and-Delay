@@ -39,18 +39,18 @@ def save(path, obj):
         json.dump(obj, stream, indent=2, allow_nan=False)
 
 
-def run(mode, perform):
-    parser = argparse.ArgumentParser(description=__doc__)
+def run(mode, perform, *, settings=None, extra_sources=()):
+    parser = argparse.ArgumentParser(description=f"Run {mode} in a new output directory.")
     parser.add_argument("--output", type=Path, required=True)
     out = parser.parse_args().output.resolve()
     root = DATA/"inputs-v1"
-    cfg = configuration()
+    cfg = configuration() if settings is None else settings
     inputs(root, cfg)
     if out.parent != DATA.resolve() or git("status", "--porcelain", "--untracked-files=no"):
         parser.error("use clean tracked sources and a new directory directly under results/outage_atlas")
     if version("libsumo") != "1.27.1":
         parser.error("install the pinned research dependencies")
-    sources = [CONFIG, ROOT/"configs/atlas_warm.yaml", ROOT/"scripts/run_external.py",
+    sources = [CONFIG, ROOT/"configs/atlas_warm.yaml", ROOT/"scripts/run_external.py", *extra_sources,
                *sorted((ROOT/"scripts").glob("run_warm*.py")),
                *sorted((ROOT/"src/traffic_control/atlas").glob("*.py"))]
     out.mkdir(exist_ok=False)

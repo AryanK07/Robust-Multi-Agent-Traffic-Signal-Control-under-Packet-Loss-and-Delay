@@ -52,6 +52,14 @@ def simulate(sim, folder, cfg, seed, policy, burst):
         sim.close()
 
 
+def extension_target(remaining, elapsed, nominal, green, cfg):
+    """An extension moves the end beyond nominal duration, disabling a second grant."""
+    if (green and remaining == 1 and elapsed >= cfg["minimum_green"]
+            and elapsed + remaining == nominal):
+        return 1 + cfg["extension_seconds"]
+    return None
+
+
 def _observe(sim, net, cfg, policy, burst):
     tls, clock = sim.trafficlight, sim.simulation
     ids = sorted(tls.getIDList())
@@ -64,6 +72,11 @@ def _observe(sim, net, cfg, policy, burst):
     trace, physical = [], hashlib.sha256()
     exposure = departed = arrived = 0
     expected = None
+    controller = cfg.get("controller", "cut")
+    if controller not in ("cut", "extend") or (controller == "extend" and policy != "sensitive"):
+        raise ValueError("invalid controller")
+    extension = controller == "extend"
+    writes = []
     for t in range(-cfg["warmup"], cfg["horizon"]):
         if t >= 0:
             now = clock.getTime()
@@ -81,18 +94,29 @@ def _observe(sim, net, cfg, policy, burst):
             sample = sum(counts) if policy == "sensitive" else 0
             _, received = transport.step(t, sample)
             remaining = tls.getNextSwitch(light) - now
-            eligible = (policy != "fixed" and remaining > 1 and sum(b) > 0
-                        and "y" not in state.lower() and bool(served)
-                        and tls.getSpentDuration(light) >= cfg["minimum_green"])
-            frame = Frame(2*sum(a), 2*sum(b), True, eligible, sample, False)
-            if eligible and request(frame, received):
-                tls.setPhaseDuration(light, 1)
+            green = "y" not in state.lower() and bool(served)
+            if extension:
+                target = extension_target(remaining, tls.getSpentDuration(light),
+                                          tls.getPhaseDuration(light), green, cfg)
+                eligible = target is not None
+            else:
+                target = 1
+                eligible = (policy != "fixed" and remaining > 1 and sum(b) > 0
+                            and green and tls.getSpentDuration(light) >= cfg["minimum_green"])
+            # main_green selects the strict inequality direction in the inverse rule.
+            frame = Frame(2*sum(a), 2*sum(b), not extension, eligible, sample, False)
+            requested = eligible and request(frame, received)
+            if requested:
+                tls.setPhaseDuration(light, target)
             after = tls.getNextSwitch(light) - now
             changed = after != remaining
-            if changed != (eligible and request(frame, received)) or (changed and after != 1):
+            if changed != requested or (changed and after != target):
                 raise RuntimeError(f"timer write mismatch at {now}")
+            if "controller" in cfg and changed:
+                writes.append([t, phases[0], tls.getSpentDuration(light),
+                               tls.getPhaseDuration(light), remaining, after])
             expected = phases[0], after == 0
-            trace.append(Frame(frame.main_queue, frame.side_queue, True, eligible, sample, changed))
+            trace.append(Frame(frame.main_queue, frame.side_queue, frame.main_green, eligible, sample, changed))
             physical.update(repr((t, phases, state, remaining, after, a, b, counts)).encode())
         sim.simulationStep()
         if clock.getCollidingVehiclesNumber() or clock.getStartingTeleportNumber():
@@ -104,7 +128,8 @@ def _observe(sim, net, cfg, policy, burst):
             physical.update(repr((entered, left, sim.vehicle.getIDCount())).encode())
     if (tls.getPhase(light) != expected[0]) != expected[1]:
         raise RuntimeError("unexpected final phase progression")
-    return trace, dict(actions="".join("1" if f.switched else "0" for f in trace),
+    extra = {"writes": writes} if "controller" in cfg else {}
+    return trace, dict(actions="".join("1" if f.switched else "0" for f in trace), **extra,
                        observed_sha256=physical.hexdigest(), queue_seconds=exposure,
                        departed=departed, arrived=arrived, active=sim.vehicle.getIDCount(),
                        pending=len(clock.getPendingVehicles()))
