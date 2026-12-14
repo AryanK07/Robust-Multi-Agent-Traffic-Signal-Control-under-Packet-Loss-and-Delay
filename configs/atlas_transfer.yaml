@@ -1,0 +1,16 @@
+# Two unused portions of the original RESCO hour. Offsets in seconds.
+periods:
+  - [600, 96101]
+  - [1200, 96102]
+controllers: [cut, extend]
+warmup: 90
+prime: 30
+onsets: 90
+tail: 10
+max_length: 10
+extra_ticks: [0, 4]
+minimum_green: 5
+extension_seconds: 4
+workers: 8
+repeats: 1
+shuffle_seed: 96200
