@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Added a separate exhaustive reference runner for the warmed receiver
+  study frozen in `8242941`. Retained the previous SUMO adapter and inputs.
+
 - Verified all ten public pilot blocks, including the negative controls.
   Added a disk checker and generated evidence. Documented both failed
   criteria and the exploratory onset diagnostic. Phase 12 remains on hold.

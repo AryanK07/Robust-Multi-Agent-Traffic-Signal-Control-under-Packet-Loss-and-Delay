@@ -27,3 +27,12 @@ For the separate scaling diagnostic use a healthy-only simulation per city start
 ## Interpretation
 
 Counts are a finite census of six paired blocks. Describe uncertainty through per-block results and timing spread. No independent-seed p-values, claims about delay reduction, conclusions about deployed safety or retrospective rewriting of prior gates. A replication on a second machine by another investigator and broader novelty review remain separate requirements. Retain manifests, versions, complete raw records and warnings under new names. The original campaign is immutable.
+
+## Reproduction
+
+Protocol commit `8242941`. Install the [pinned research environment](REPRODUCTION.md), then run from the repository root. Use fresh names for every directory and log. The reference uses four independent processes, and stores each observed frame and outcome in compressed JSON lines. The grouped processes must not read these files when choosing representatives.
+
+```powershell
+python scripts/run_external.py --fetch
+python scripts/run_warm.py --output results/outage_atlas/warm_ref_001 2> results/outage_atlas/warm_ref_001.stderr.log
+```
