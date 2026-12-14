@@ -1,0 +1,55 @@
+{
+  "config": {
+    "seeds": [
+      62011,
+      62012,
+      62013
+    ],
+    "profiles": {
+      "balanced": [
+        4,
+        6,
+        6
+      ],
+      "arterial": [
+        2,
+        7,
+        4
+      ]
+    },
+    "demand_seconds": 90,
+    "horizon": 180,
+    "minimum_green": 5,
+    "yellow": 3,
+    "starts": [
+      15,
+      25,
+      35,
+      45,
+      55,
+      65,
+      75,
+      85
+    ],
+    "max_length": 12,
+    "extra_ticks": [
+      0,
+      4
+    ]
+  },
+  "git": "a11714eea1f19ea8a53e9f3f7e2bfd99fbd2511c",
+  "python": "3.14.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "libsumo": "1.27.1",
+  "yaml": "6.0.3",
+  "netconvert": "Eclipse SUMO netconvert 1.27.1",
+  "created": "2026-12-14T08:12:14.968893+00:00",
+  "sha256": {
+    "src/traffic_control/atlas/__init__.py": "72fb5ed2b6eead9afa63f24ba2699af22272e6193a6a8f1da9330c28369ba61a",
+    "src/traffic_control/atlas/corridor.py": "accd8b6a2ef0a7bced68e7f826f004ede3d46cfdb94afa21bb46f6673776953b",
+    "src/traffic_control/atlas/partition.py": "19b105c051cf14aa44e2c795b704762d7943d720f83c8491329f4ade99b52f19",
+    "src/traffic_control/atlas/study.py": "d48c0ad99a137d9c98b4010a0b461cbba310a8c3ee379b78c4b3b03101027ff4",
+    "scripts/run_atlas.py": "3765afb4b9f0ecb136576ecdda1aad164ea015fb76b23b80fa213ec3c662d453",
+    "src/traffic_control/environment/trip_metrics.py": "80506682f10f5868f6b256216273b7a800c1c51faafd575ccf5ac2907d4889e7"
+  }
+}

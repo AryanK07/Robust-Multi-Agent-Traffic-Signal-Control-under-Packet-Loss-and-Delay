@@ -6,6 +6,13 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
+**[Outage Atlas redesign and results](docs/redesign/README.md)** ·
+[Run and verify](docs/redesign/REPRODUCTION.md) · [Measured cases](docs/redesign/evidence/report.md)
+
+Across 1,152 synthetic loss/delay windows, 26 representative runs matched
+1,158 exhaustive runs including healthy references. Half the impaired cases
+had unfinished traffic. The measured saving concerns offline testing only.
+
 The separate [Outage Atlas redesign](docs/redesign/PROTOCOL.md) evaluates
 communication interruptions offline. See the [decision](docs/redesign/DECISION.md)
 and [evidence matrix](docs/redesign/EVIDENCE.md). With the research environment

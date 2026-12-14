@@ -2,6 +2,13 @@
 
 ## Current Phase
 
+Separate redesign on `codex/outage-atlas` (2026-12-14). The
+[Outage Atlas prototype](docs/redesign/README.md) passed its development
+comparison and standalone reproduction. 111 tests passed and compilation
+passed. The next research step is independent benchmark validation.
+No agency data, field deployment or final novelty claim. The remaining
+sections describe the archived project.
+
 Phase 11 — audit, controlled follow-up, analysis and reproducibility archive
 completed. Findings are limited/mixed; no superiority or novelty is established.
 Phase 12 has not started. See [the readiness report](docs/PHASE11_READINESS.md).

@@ -1,5 +1,21 @@
 # Experiment Log
 
+## Outage Atlas development and standalone check — 2026-12-14
+
+Protocol 10b8a17, configuration `configs/outage_atlas.yaml`, exhaustive and
+grouped census a11714e in `results/outage_atlas/development_001`, standalone
+check 7a3f784 in `results/outage_atlas/fast_001`. Two synthetic crossings,
+three paired seeds 62011–62013, two profiles, 180 seconds, 8 onsets, 12
+durations and loss or four-second added delay. Deterministic queue controllers,
+no training. 1,152 impaired cases plus six matched references per arm, six
+additional local runs. 26 grouped vs 1,158 direct physical runs, 46.67 s
+direct vs 1.07 s grouped in the timed portion. All 5,018 membership checks
+passed. Another 26 standalone runs recovered all 1,152 cases. Zero unfinished
+balanced cases and 576 unfinished arterial cases. 99 waiting increases,
+28 decreases and 1,025 unchanged. See the [analysis](docs/redesign/README.md)
+for timing exclusions, assumptions and adverse findings. Development census
+only. All raw records retained separately from Phase 11.
+
 ## Archive verification — 2026-11-14
 
 The original campaign, audit and all seven follow-up campaign directories were

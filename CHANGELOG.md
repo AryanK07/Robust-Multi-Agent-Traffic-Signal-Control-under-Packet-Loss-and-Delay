@@ -4,6 +4,10 @@
 
 ### Outage Atlas research prototype
 
+- Verified all 1,152 synthetic interruption windows against exhaustive SUMO.
+  Recorded the standalone reproduction, measured costs, unfinished arterial
+  demand, literature comparison, design choices and external validation plan.
+
 - Added a standalone grouped mode and a cross-run checker that verifies
   stored hashes and trip metrics before generating the sensitivity map.
 
