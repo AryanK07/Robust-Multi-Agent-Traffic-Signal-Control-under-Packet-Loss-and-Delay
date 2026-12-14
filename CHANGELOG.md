@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Added an Outage Atlas publication roadmap with a bounded validation plan,
+  explicit evidence limits and a separate decision before Phase 12.
+
 - Verified the transfer study against fresh exhaustive simulations and
   documented the inactive extension rule. Added timer and threshold checks,
   a compressed case table and a Windows-safe console summary.

@@ -6,6 +6,10 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
+The active research direction is **Outage Atlas**. See the
+[publication roadmap](docs/redesign/PUBLICATION_ROADMAP.md) for the proposed
+validation and drafting schedule.
+
 **[Two-controller transfer study](docs/redesign/TRANSFER_FINDINGS.md)** ·
 [Generated report](docs/redesign/transfer_v1/report.md) ·
 [Cross-machine reproduction](docs/redesign/REPRODUCTION_RESULT.md)

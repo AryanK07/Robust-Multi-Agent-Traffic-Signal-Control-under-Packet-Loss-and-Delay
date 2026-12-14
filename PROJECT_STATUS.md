@@ -2,7 +2,9 @@
 
 ## Current Phase
 
-Separate redesign on `codex/outage-atlas` (2026-12-14). The
+Outage Atlas is the sole active research direction on `codex/outage-atlas`
+(2026-12-14). The [publication roadmap](docs/redesign/PUBLICATION_ROADMAP.md)
+sets out the proposed review and drafting decision. The
 [Outage Atlas prototype](docs/redesign/README.md) passed its development
 comparison and standalone reproduction. The [public network pilot](docs/redesign/PUBLIC_FINDINGS.md)
 passed exhaustive correctness checks and failed both research criteria.

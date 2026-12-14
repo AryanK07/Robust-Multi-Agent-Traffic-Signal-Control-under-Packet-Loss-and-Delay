@@ -1,5 +1,7 @@
 # Outage Atlas — Exact simulation reuse for traffic-signal telemetry interruptions
 
+**[Publication roadmap](PUBLICATION_ROADMAP.md)** · Current scope, evidence limits and the proposed Phase 12 decision.
+
 **Latest follow-up.** The [transfer test](TRANSFER_FINDINGS.md) recovered
 all outcomes but failed the sensitivity criterion across controllers.
 The earlier [cross-machine reproduction](REPRODUCTION_RESULT.md) matched.
