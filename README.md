@@ -6,6 +6,13 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
+**[Public-network pilot and decision](docs/redesign/PUBLIC_FINDINGS.md)**
+([generated tables](docs/redesign/public_v1/report.md)). All 1,200 interruption
+windows matched exhaustive simulation. Atlas and direct replay both used
+24 simulations in the main comparison. All changed actions began with
+an empty receiver cache in Cologne. Both predeclared research criteria
+failed. Phase 12 remains on hold.
+
 **[Outage Atlas redesign and results](docs/redesign/README.md)** ·
 [Run and verify](docs/redesign/REPRODUCTION.md) · [Measured cases](docs/redesign/evidence/report.md)
 

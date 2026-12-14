@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Verified all ten public pilot blocks, including the negative controls.
+  Added a disk checker and generated evidence. Documented both failed
+  criteria and the exploratory onset diagnostic. Phase 12 remains on hold.
+
 - Froze the two-city pilot in `313aa15`. Added a checked public input loader,
   static-program adapter, indexed duration bounds and timed replay baselines.
 

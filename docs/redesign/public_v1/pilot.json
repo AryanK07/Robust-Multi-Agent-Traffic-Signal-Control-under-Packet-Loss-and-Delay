@@ -1,0 +1,930 @@
+{
+  "manifest": {
+    "commit": "4bef4ddbea3d67676cac584c52c561a2287954ee",
+    "config": {
+      "revision": "f1ed9a174f8de41fc9d8689373b836bc882570dc",
+      "networks": {
+        "cologne3": {
+          "light": "360082",
+          "begin": 25200,
+          "sha256": {
+            "LICENSE": "306b7b320c107562dd5d8a25494513f55a2f372dcbff7debac568f617785a9b6",
+            "cologne3.net.xml": "63784251ef0419b084a92870dd1ca1d7ff6a4e2e0ae925f4e854f46528f8b674",
+            "cologne3.rou.xml": "65b51b62aa1cfe101b43b0c2591158ae3ab613b7075af135414f96c7d06f87fc",
+            "cologne3.sumocfg": "cfd7bd050f991844ac4c569135526c7e1d6b568049eaf7d4992fb9aaf77c64f8"
+          }
+        },
+        "ingolstadt7": {
+          "light": "32564122",
+          "begin": 57600,
+          "sha256": {
+            "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+            "ingolstadt7.net.xml": "dc3b64f34668ea4f16c36cc734b10235b6876e8bd219735442a5449f0573461b",
+            "ingolstadt7.rou.xml": "1ff27554bfb87b59bdb8c00b590d2aa4605c4afbd1b3e2a36a669c05ade444f2",
+            "ingolstadt7.sumocfg": "c1167107ed477b91211a553994a4bbeebe1cd7643df4937a39526ac39d6f6e72"
+          }
+        }
+      },
+      "seeds": [
+        83101,
+        83102,
+        83103
+      ],
+      "shuffle_seed": 83200,
+      "warmup": 60,
+      "horizon": 140,
+      "minimum_green": 5,
+      "starts": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "max_length": 10,
+      "extra_ticks": [
+        0,
+        4
+      ],
+      "timing_rounds": 3,
+      "dense_limit": 60,
+      "dense_rounds": 5
+    },
+    "python": "3.14.0",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "created": "2026-12-14T08:29:24.464898+00:00",
+    "versions": {
+      "libsumo": "1.27.1",
+      "sumolib": "1.27.1",
+      "traci": "1.27.1",
+      "PyYAML": "6.0.3"
+    },
+    "sha256": {
+      "configs/atlas_external.yaml": "5da36aa5f92322157e6f8099182de0582b619a3314fc4a51dc08b8ab8745a914",
+      "scripts/run_external.py": "d98266c78add8d1c60be4d0f963e632bac1cb70dcdc4dd477cf79ebae6d3877e",
+      "src/traffic_control/atlas/__init__.py": "72fb5ed2b6eead9afa63f24ba2699af22272e6193a6a8f1da9330c28369ba61a",
+      "src/traffic_control/atlas/corridor.py": "accd8b6a2ef0a7bced68e7f826f004ede3d46cfdb94afa21bb46f6673776953b",
+      "src/traffic_control/atlas/indexed.py": "6b4b62c7ff3886a5863ff317faf93ed701106052165224e9de72b5eae6a848bb",
+      "src/traffic_control/atlas/partition.py": "19b105c051cf14aa44e2c795b704762d7943d720f83c8491329f4ade99b52f19",
+      "src/traffic_control/atlas/pilot.py": "f6180f98b1c0da4dad573c8e414cd2d0348f2b4e6e2ba93650916371a8eefa3f",
+      "src/traffic_control/atlas/public_network.py": "c4a9c6b30aea670949734624c16ae72739d4c21acf200d91aaf4bc0c7ed5f972",
+      "src/traffic_control/atlas/study.py": "def7159cb4dd512184e4b36e5fc95ee971e60b3dafc43a6d3a41158d60a4c97e"
+    }
+  },
+  "blocks": [
+    {
+      "name": "cologne3-83101-sensitive",
+      "policy": "sensitive",
+      "times": [
+        {
+          "arm": "atlas",
+          "runs": 9,
+          "wall": 0.7056327000027522,
+          "cpu": 0.703125
+        },
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 10.105893300002208,
+          "cpu": 9.8125
+        },
+        {
+          "arm": "replay",
+          "runs": 9,
+          "wall": 0.6874759999918751,
+          "cpu": 0.671875
+        },
+        {
+          "arm": "nominal",
+          "runs": 21,
+          "wall": 1.6288354999851435,
+          "cpu": 1.59375
+        },
+        {
+          "arm": "onset",
+          "runs": 12,
+          "wall": 1.0197402000194415,
+          "cpu": 1.0
+        },
+        {
+          "arm": "replay",
+          "runs": 9,
+          "wall": 0.6917298999906052,
+          "cpu": 0.6875
+        },
+        {
+          "arm": "atlas",
+          "runs": 9,
+          "wall": 0.7132577000011224,
+          "cpu": 0.6875
+        },
+        {
+          "arm": "atlas",
+          "runs": 9,
+          "wall": 0.6728531999979168,
+          "cpu": 0.65625
+        },
+        {
+          "arm": "replay",
+          "runs": 9,
+          "wall": 0.6714208000048529,
+          "cpu": 0.671875
+        }
+      ],
+      "classes": 9,
+      "healthy_queue": 335,
+      "changed": 20,
+      "lower": 5,
+      "higher": 15,
+      "min_delta": -71,
+      "max_delta": 152,
+      "dense": {
+        "timings": [
+          {
+            "arm": "replay",
+            "wall": 0.040101899998262525
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003581999975722283
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0032863999949768186
+          },
+          {
+            "arm": "replay",
+            "wall": 0.0398902999877464
+          },
+          {
+            "arm": "replay",
+            "wall": 0.03967109997756779
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0034355999960098416
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0034453000116627663
+          },
+          {
+            "arm": "replay",
+            "wall": 0.040746499988017604
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003343499993206933
+          },
+          {
+            "arm": "replay",
+            "wall": 0.04107130001648329
+          }
+        ],
+        "matches": 9240,
+        "cases": 9720
+      }
+    },
+    {
+      "name": "cologne3-83102-sensitive",
+      "policy": "sensitive",
+      "times": [
+        {
+          "arm": "nominal",
+          "runs": 21,
+          "wall": 1.5674677999923006,
+          "cpu": 1.546875
+        },
+        {
+          "arm": "replay",
+          "runs": 6,
+          "wall": 0.4485354000062216,
+          "cpu": 0.4375
+        },
+        {
+          "arm": "atlas",
+          "runs": 6,
+          "wall": 0.4434602000110317,
+          "cpu": 0.4375
+        },
+        {
+          "arm": "onset",
+          "runs": 10,
+          "wall": 0.7713421999942511,
+          "cpu": 0.78125
+        },
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 10.266638399974909,
+          "cpu": 10.078125
+        },
+        {
+          "arm": "atlas",
+          "runs": 6,
+          "wall": 0.47340749998693354,
+          "cpu": 0.453125
+        },
+        {
+          "arm": "replay",
+          "runs": 6,
+          "wall": 0.4541014999849722,
+          "cpu": 0.4375
+        },
+        {
+          "arm": "replay",
+          "runs": 6,
+          "wall": 0.459594299987657,
+          "cpu": 0.46875
+        },
+        {
+          "arm": "atlas",
+          "runs": 6,
+          "wall": 0.4611393999948632,
+          "cpu": 0.4375
+        }
+      ],
+      "classes": 6,
+      "healthy_queue": 324,
+      "changed": 20,
+      "lower": 16,
+      "higher": 4,
+      "min_delta": -70,
+      "max_delta": 52,
+      "dense": {
+        "timings": [
+          {
+            "arm": "replay",
+            "wall": 0.042850300000282004
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.005225200002314523
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.004562599991913885
+          },
+          {
+            "arm": "replay",
+            "wall": 0.041168800002196804
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0034747000026982278
+          },
+          {
+            "arm": "replay",
+            "wall": 0.04117390001192689
+          },
+          {
+            "arm": "replay",
+            "wall": 0.04287490001297556
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0033220000041183084
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003080099995713681
+          },
+          {
+            "arm": "replay",
+            "wall": 0.03970989998197183
+          }
+        ],
+        "matches": 8977,
+        "cases": 9720
+      }
+    },
+    {
+      "name": "cologne3-83103-sensitive",
+      "policy": "sensitive",
+      "times": [
+        {
+          "arm": "onset",
+          "runs": 10,
+          "wall": 0.7724456999858376,
+          "cpu": 0.765625
+        },
+        {
+          "arm": "nominal",
+          "runs": 21,
+          "wall": 1.616506099991966,
+          "cpu": 1.59375
+        },
+        {
+          "arm": "replay",
+          "runs": 6,
+          "wall": 0.49642159999348223,
+          "cpu": 0.5
+        },
+        {
+          "arm": "atlas",
+          "runs": 6,
+          "wall": 0.5584762999787927,
+          "cpu": 0.53125
+        },
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 9.364635800011456,
+          "cpu": 9.328125
+        },
+        {
+          "arm": "replay",
+          "runs": 6,
+          "wall": 0.463840699987486,
+          "cpu": 0.453125
+        },
+        {
+          "arm": "atlas",
+          "runs": 6,
+          "wall": 0.45773570000892505,
+          "cpu": 0.453125
+        },
+        {
+          "arm": "replay",
+          "runs": 6,
+          "wall": 0.4576465999998618,
+          "cpu": 0.453125
+        },
+        {
+          "arm": "atlas",
+          "runs": 6,
+          "wall": 0.4648409000074025,
+          "cpu": 0.46875
+        }
+      ],
+      "classes": 6,
+      "healthy_queue": 370,
+      "changed": 20,
+      "lower": 10,
+      "higher": 10,
+      "min_delta": -50,
+      "max_delta": 18,
+      "dense": {
+        "timings": [
+          {
+            "arm": "replay",
+            "wall": 0.042241299990564585
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003317599999718368
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003133899997919798
+          },
+          {
+            "arm": "replay",
+            "wall": 0.04045530001167208
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.004140599980019033
+          },
+          {
+            "arm": "replay",
+            "wall": 0.04005089998827316
+          },
+          {
+            "arm": "replay",
+            "wall": 0.041284000006271526
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0032256999984383583
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003139899985399097
+          },
+          {
+            "arm": "replay",
+            "wall": 0.040371600014623255
+          }
+        ],
+        "matches": 9184,
+        "cases": 9720
+      }
+    },
+    {
+      "name": "cologne3-83101-local",
+      "policy": "local",
+      "times": [
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 9.731022500025574,
+          "cpu": 9.515625
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.07716670000809245,
+          "cpu": 0.078125
+        },
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.07691550001618452,
+          "cpu": 0.078125
+        },
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.07491599998320453,
+          "cpu": 0.0625
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.07781360001536086,
+          "cpu": 0.078125
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 246,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0
+    },
+    {
+      "name": "cologne3-83101-fixed",
+      "policy": "fixed",
+      "times": [
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.08242600000812672,
+          "cpu": 0.078125
+        },
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 9.41815390001284,
+          "cpu": 9.265625
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.07732250000117347,
+          "cpu": 0.078125
+        },
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.07914200000232086,
+          "cpu": 0.078125
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.07799320001504384,
+          "cpu": 0.078125
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 543,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0
+    },
+    {
+      "name": "ingolstadt7-83101-sensitive",
+      "policy": "sensitive",
+      "times": [
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 13.803435000008903,
+          "cpu": 13.65625
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.11125960000208579,
+          "cpu": 0.09375
+        },
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.1149437999993097,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.1096356000052765,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.1141868999984581,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.10948539999662898,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.11098670001956634,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.11008659997605719,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.11018809999222867,
+          "cpu": 0.109375
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 60,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "dense": {
+        "timings": [
+          {
+            "arm": "replay",
+            "wall": 0.038784900010796264
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003186700021615252
+          },
+          {
+            "arm": "replay",
+            "wall": 0.038926100009121
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003943899995647371
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003036000009160489
+          },
+          {
+            "arm": "replay",
+            "wall": 0.0386063999903854
+          },
+          {
+            "arm": "replay",
+            "wall": 0.038652699993690476
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0031302999996114522
+          },
+          {
+            "arm": "replay",
+            "wall": 0.0397549000044819
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.003355699998792261
+          }
+        ],
+        "matches": 8938,
+        "cases": 9720
+      }
+    },
+    {
+      "name": "ingolstadt7-83102-sensitive",
+      "policy": "sensitive",
+      "times": [
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 13.810495800018543,
+          "cpu": 13.5625
+        },
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.11079310000059195,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.1111803000094369,
+          "cpu": 0.125
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.11317670001881197,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.12262819998431951,
+          "cpu": 0.125
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.1127258000196889,
+          "cpu": 0.09375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.10923699999693781,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.1061041000066325,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.11191700000199489,
+          "cpu": 0.09375
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 49,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "dense": {
+        "timings": [
+          {
+            "arm": "atlas",
+            "wall": 0.0032725000055506825
+          },
+          {
+            "arm": "replay",
+            "wall": 0.03927159999147989
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0033125999907497317
+          },
+          {
+            "arm": "replay",
+            "wall": 0.040739200019743294
+          },
+          {
+            "arm": "replay",
+            "wall": 0.0398566999938339
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.005273399990983307
+          },
+          {
+            "arm": "replay",
+            "wall": 0.04069419999723323
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0034115999878849834
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.004587600007653236
+          },
+          {
+            "arm": "replay",
+            "wall": 0.040918399987276644
+          }
+        ],
+        "matches": 9720,
+        "cases": 9720
+      }
+    },
+    {
+      "name": "ingolstadt7-83103-sensitive",
+      "policy": "sensitive",
+      "times": [
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.11179809999885038,
+          "cpu": 0.125
+        },
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.11013180000009015,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 13.648868099990068,
+          "cpu": 13.390625
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.10902430000714958,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.10718520000227727,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.11824949999572709,
+          "cpu": 0.125
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.10663260001456365,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.11338029999751598,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.11050420001265593,
+          "cpu": 0.109375
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 59,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0,
+      "dense": {
+        "timings": [
+          {
+            "arm": "replay",
+            "wall": 0.04195119999349117
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0031356999825220555
+          },
+          {
+            "arm": "replay",
+            "wall": 0.039741999993566424
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0039824000268708915
+          },
+          {
+            "arm": "replay",
+            "wall": 0.03825610000058077
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0032219999993685633
+          },
+          {
+            "arm": "replay",
+            "wall": 0.03993330002413131
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0031288999889511615
+          },
+          {
+            "arm": "atlas",
+            "wall": 0.0030713000160176307
+          },
+          {
+            "arm": "replay",
+            "wall": 0.040950900001917034
+          }
+        ],
+        "matches": 8992,
+        "cases": 9720
+      }
+    },
+    {
+      "name": "ingolstadt7-83101-local",
+      "policy": "local",
+      "times": [
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 13.631071199983126,
+          "cpu": 13.359375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.1273423999955412,
+          "cpu": 0.125
+        },
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.11858410001150332,
+          "cpu": 0.0625
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.12123520000022836,
+          "cpu": 0.125
+        },
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.12354670002241619,
+          "cpu": 0.125
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 60,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0
+    },
+    {
+      "name": "ingolstadt7-83101-fixed",
+      "policy": "fixed",
+      "times": [
+        {
+          "arm": "nominal",
+          "runs": 1,
+          "wall": 0.11423340000328608,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "onset",
+          "runs": 1,
+          "wall": 0.11048770000343211,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "replay",
+          "runs": 1,
+          "wall": 0.10929020002367906,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "atlas",
+          "runs": 1,
+          "wall": 0.1112530000100378,
+          "cpu": 0.109375
+        },
+        {
+          "arm": "exhaustive",
+          "runs": 121,
+          "wall": 13.966455400019186,
+          "cpu": 13.640625
+        }
+      ],
+      "classes": 1,
+      "healthy_queue": 73,
+      "changed": 0,
+      "lower": 0,
+      "higher": 0,
+      "min_delta": 0,
+      "max_delta": 0
+    }
+  ],
+  "useful": false,
+  "runtime": false,
+  "inventory_sha256": "600b94679ea1f79253459bd2cec1658e5fe09904aba3d26c514b345abb667085"
+}

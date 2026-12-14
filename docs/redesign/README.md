@@ -1,5 +1,9 @@
 # Outage Atlas — Exact simulation reuse for traffic-signal telemetry interruptions
 
+**Update after public-network validation.** See the [pilot decision](PUBLIC_FINDINGS.md)
+and [checked results](public_v1/report.md). The timing and utility criteria
+failed. The earlier development decision below records why we ran this pilot.
+
 **Decision, 14 December 2026.** Build an offline testing instrument for a traffic engineer deciding which communication interruptions merit replay and investigation. Its output is a reproducible table mapping interruption windows to executed service and traffic consequences. The research objective is cheaper, complete simulation coverage under an explicit model. The controller itself is replaceable within the model contract.
 
 [Critical audit and eight-way selection](DECISION.md) · [Literature and novelty matrix](EVIDENCE.md) · [Predeclared experiment and proof](PROTOCOL.md) · [Measured comparison](evidence/report.md) · [Reproduction and next study](REPRODUCTION.md)

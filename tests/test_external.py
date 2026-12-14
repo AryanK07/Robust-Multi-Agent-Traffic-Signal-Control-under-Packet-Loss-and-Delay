@@ -66,3 +66,26 @@ def test_invalid_windows_fail_closed():
         Index(trace).band(1, 0, 8)
     with pytest.raises(ValueError):
         Index(trace).replay(Burst(8, 1, 2))
+
+
+def test_first_divergence_distinguishes_ineligible_and_nonpivotal_inputs():
+    from scripts.check_external import opportunities
+
+    # A missing count cannot matter on mandatory green, or with a wide margin.
+    raw = [(0, 0, True, False, 1, False), (6, 0, True, True, 2, False),
+           (2, 0, True, True, 3, True)]
+    assert opportunities(raw, [Burst(t, 1, 0) for t in range(3)]) == dict(
+        windows=3, differing_input=3, during_eligibility=2, first_divergence=1)
+
+
+def test_timing_rule_uses_medians_and_both_cities():
+    from scripts.check_external import summary
+
+    blocks = []
+    for name, atlas_time in [("a", 0.5), ("b", 1.01)]:
+        times = [dict(arm=arm, wall=1, cpu=1, runs=3) for arm in ARMS if arm != "atlas"]
+        times.extend(dict(arm="atlas", wall=t, cpu=1, runs=2) for t in (0.1, atlas_time, 100))
+        blocks.append(dict(name=name+"-1", policy="sensitive", changed=1, times=times))
+    rows, useful, timing = summary(blocks, {"networks": ["a", "b"]})
+    assert rows[-1]["wall"] == 1.51
+    assert useful and not timing

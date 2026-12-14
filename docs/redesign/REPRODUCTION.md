@@ -1,5 +1,9 @@
 # Building, checking and extending Outage Atlas
 
+For the subsequent two-city experiment use the [public pilot protocol](EXTERNAL_PROTOCOL.md)
+and [disk audit](PUBLIC_FINDINGS.md). The environment and roadmap below
+describe the earlier synthetic development study.
+
 ## Reproduce from a clean research branch
 
 Measured environment Windows, Python 3.14, SUMO netconvert and libsumo 1.27.1, 18 logical processors and approximately 16 GB installed RAM. The study is sequential. No GPU, trained checkpoints, commercial solver or external data are required. Budget 4 CPU cores, 8 GB RAM and 1 GB free storage for the pilot as a planning estimate, not a measured minimum. Use version-matched SUMO binaries on PATH. On the host libsumo warned about optional PyArrow 25.0.1 vs compiled Arrow 23. No Arrow API is used. A clean locked environment avoids that optional dependency.

@@ -1,0 +1,7 @@
+block,windows,differing_input,during_eligibility,first_divergence,scheduled_positive_starts,unsampled_windows,predicted_changes
+cologne3-83101-sensitive,120,98,45,20,0,2500,72
+cologne3-83102-sensitive,120,102,38,20,0,2500,107
+cologne3-83103-sensitive,120,94,38,20,0,2500,56
+ingolstadt7-83101-sensitive,120,68,8,0,0,2500,10
+ingolstadt7-83102-sensitive,120,90,0,0,0,2500,0
+ingolstadt7-83103-sensitive,120,102,12,0,0,2500,21

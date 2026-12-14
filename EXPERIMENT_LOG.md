@@ -1,5 +1,22 @@
 # Experiment Log
 
+## Public-network pilot public_001 — 2026-12-14
+
+[Protocol](docs/redesign/EXTERNAL_PROTOCOL.md) 313aa15, runner 4bef4dd,
+`configs/atlas_external.yaml`. RESCO Cologne3 and Ingolstadt7, seeds
+83101–83103, one deterministic green-shortening receiver, local and
+fixed controls on 83101. No training. Six starts, ten lengths, loss
+or four seconds of delay. Warm-up 60 s, observation 140 s. The
+[generated report](docs/redesign/public_v1/report.md) records timings,
+classes and local stopped-vehicle exposure. All 1,200 windows matched
+exhaustive runs, including controls. The two research criteria failed.
+Changed actions were confined to startup in Cologne. A separate
+[post hoc diagnostic](docs/redesign/PUBLIC_FINDINGS.md) uses the same
+healthy traces. No new measured traffic outcomes were inferred from it.
+Raw JSON in `results/outage_atlas/public_001`, log alongside it.
+Background signal warning and truncation documented. No collision or
+teleport stop. No changes to the original Phase 11 campaign.
+
 ## Outage Atlas development and standalone check — 2026-12-14
 
 Protocol 10b8a17, configuration `configs/outage_atlas.yaml`, exhaustive and
