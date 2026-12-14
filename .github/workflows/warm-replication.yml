@@ -1,0 +1,62 @@
+name: Replicate operating census
+on:
+  push:
+    branches: [codex/warm-replication]
+    paths: [.github/workflows/warm-replication.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  replicate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PYTHONPATH: src
+      DATA: results/outage_atlas
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          ref: 5da0b05dca650f8a14a81e2c1b2b89d14fa44249
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.12"
+      - name: Install pinned simulator and verify original benchmark inputs
+        run: |
+          python -m pip install --only-binary=:all: libsumo==1.27.1 traci==1.27.1 sumolib==1.27.1 sumo-data==1.27.1 PyYAML==6.0.3
+          python scripts/run_external.py --fetch
+      - name: Run full reference census
+        run: python scripts/run_warm.py --output "$DATA/ref" 2> "$DATA/reference.log"
+      - name: Time the three grouping methods sequentially
+        run: python scripts/run_warm_grouped.py --output "$DATA/groups" 2> "$DATA/grouped.log"
+      - name: Measure long window matching
+        run: python scripts/run_warm_scaling.py --output "$DATA/long" 2> "$DATA/scaling.log"
+      - name: Audit all classes and outcomes
+        run: |
+          python scripts/check_warm.py "$DATA/ref" "$DATA/groups" "$DATA/long" --export "$DATA/checked"
+          cat "$DATA/checked/report.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Compare all case records to the original Windows study
+        run: |
+          gzip -dc docs/redesign/warm_v1/outcomes.csv.gz | cmp - "$DATA/checked/outcomes.csv"
+          cmp docs/redesign/warm_v1/decisions.csv "$DATA/checked/decisions.csv"
+          cmp docs/redesign/warm_v1/effects.csv "$DATA/checked/effects.csv"
+      - name: Compare end-to-end criterion
+        if: always() && hashFiles('results/outage_atlas/checked/verification.json') != ''
+        run: |
+          python -c 'import json,sys; a,b=[json.load(open(p+"/verification.json")) for p in ("docs/redesign/warm_v1","results/outage_atlas/checked")]; sys.exit(a["runtime"]["passed"] != b["runtime"]["passed"])'
+      - name: Compare compact matching criterion
+        if: always() && hashFiles('results/outage_atlas/checked/verification.json') != ''
+        run: |
+          python -c 'import json,sys; a,b=[json.load(open(p+"/verification.json")) for p in ("docs/redesign/warm_v1","results/outage_atlas/checked")]; sys.exit(a["scaling"]["900"]["passed"] != b["scaling"]["900"]["passed"])'
+      - name: Retain derived evidence and warnings
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: operating-reproduction
+          retention-days: 14
+          path: |
+            results/outage_atlas/checked/
+            results/outage_atlas/*.log
+            results/outage_atlas/*/failure.txt
+            results/outage_atlas/*/manifest.json
