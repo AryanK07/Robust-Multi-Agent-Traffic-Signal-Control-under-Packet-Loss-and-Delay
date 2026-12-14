@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### Outage Atlas research prototype
+
+- Compared eight directions and specified a finite, independently checked
+  burst study. Added an inverse duration calculation and feedback-loop tests.
+
 ### Phase 11 completion work
 
 - Published the complete versioned research archive with per-file checksums;

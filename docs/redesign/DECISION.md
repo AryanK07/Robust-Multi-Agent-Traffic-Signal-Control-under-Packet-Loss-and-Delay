@@ -1,0 +1,40 @@
+# Architecture decision, 14 December 2026
+
+**Choose an offline assurance tool for signal engineers.** Estimate the effect of each specified telemetry interruption on executed signal transitions and traffic, with a checkable reason for skipping redundant simulations. The immediate beneficiary is a test engineer with a fixed simulation budget. There is no observed field benefit yet.
+
+## What broke the case for another learner
+
+Starting point [35fd29d](../../PROJECT_STATUS.md). The [stored statistics](../results/reserved_final_statistics.json), [method audit](../PHASE11_READINESS.md) and scenario/control source agree on these limitations. This is a review of the preserved evidence, not a new replication of 1,505 evaluations.
+
+- Each junction has two turning movements in a closed four-node geometry. Demand originates and ends on internal links. Twenty vehicles released over 30 seconds with a 120-second evaluation do little to isolate downstream blocking or sustained conflicts. Six equivalent-looking traffic averages would be weak evidence. Here even the seven matched fields agree for all 625 full-robust records versus local.
+- The runner counts requested greedy choices changed by zeroing inputs (732/60,000 for robust always). A request during yellow or minimum green cannot switch a light. Even an accepted switch can occur with no vehicle affected. Neither a changed Q vector nor an observed association estimates delay caused by an outage.
+- The broad joint box admits mutually inconsistent age, availability and freshness. Zero of 600,000 checks certified invariance. Pull matched periodic pull, while the adaptive push rule used fewer packets. Repeating the same policy calculation ten times per second for one-second decisions and counting traffic-free tails confounds the engineering case for the added protocol.
+- A one-second controller, constant exploration, tiny linear models and fixed delay are reasonable controls. They lack field signal plans, sensor uncertainty, diverse demand, independent traffic replicates and deployment tests. Equal packet-loss seeds in a sequential RNG do not pair the same transmission events when strategies send different numbers of packets. The 19 censored full-ideal cases cluster in one seed. A two-sided five-pair exact sign test cannot reach 5%. More conditions do not repair that.
+- The original 20-second proxy, stale counter and provenance limits remain documented in the [original audit](../PHASE11_AUDIT.md). Preserve the mature simulator and data practices. Retire training, freshness ablations and gate tuning from the new critical path. Linear inference is cheap. Repeated simulation, storage, validation and the product of policies × seeds × traffic × impairment cases dominate. A larger model would increase those costs without resolving the identification problem.
+- Action-gap requests and perturbation certificates have predecessors [VBC](https://arxiv.org/html/1909.02682v2) and [CroMAC](https://arxiv.org/abs/2305.13936). The prior combination is an evaluated implementation. Its independent methodological novelty remains unestablished.
+
+## Eight alternatives
+
+Scores are engineering judgements before collection. F feasibility, N plausible novelty, I operational impact, D depth, P publication potential, E resource efficiency, S scalability. Weighted score = .25F + .25N + .15I + .10D + .10P + .10E + .05S. Each component is out of ten. No acceptance probabilities are implied.
+
+|Direction|F|N|I|D|P|E|S|Weighted|
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+|A. Exact outage-duration partition|9|7|7|8|7|9|7|7.80|
+|B. Storage-aware interval pressure|7|6|9|8|7|9|8|7.40|
+|C. Detector placement for redundant observation|7|5|8|7|6|8|8|6.70|
+|D. Sequential change detection for silent stale telemetry|8|5|8|7|6|9|9|7.10|
+|E. Equity-constrained fallback timing|6|6|8|8|7|7|6|6.70|
+|F. Rare-outage probability estimation|6|6|7|9|7|6|7|6.60|
+|G. Probabilistic missing-count reconstruction|5|4|7|8|5|4|7|5.35|
+|H. Field-calibrated failover digital twin|3|6|9|9|7|3|5|5.75|
+
+- **A**. Testing every onset and length duplicates full rollouts. Invert the legal actuator choices of a completed trace to cover whole duration intervals, including changed trajectories. Python and CPU SUMO, one trace at a time. Exact agreement and wall time are testable without field labels. General fault pruning already exists. Dense sensitivity or hidden memory can erase the advantage. A methods/tool submission depends on independent validation and wider benchmarks.
+- **B**. Stale receiving capacity can admit traffic to a full link. Propagate conservation-law occupancy intervals using bounded inflow and discharge, optimize worst-case pressure subject to service limits. Unlike mean imputation this needs validated capacities and turn bounds from counts or simulation. CPU, sparse local arithmetic, moderate integration. Could reduce blocked green time. Loose bounds can starve approaches. A control paper needs calibrated uncertainty and strong pressure baselines.
+- **C**. Limited detector budgets leave critical blind spots. Solve a graph coverage or integer program minimizing expected executed-decision disagreements after a sensor failure. Unlike geometric coverage the objective weights decisions. Needs a topology, candidate costs and simulated disablement labels. CPU greedy selection scales better than exhaustive search. Useful for retrofit prioritization, but unrealistic cost and correlated-failure assumptions could dominate. Applied optimization potential, conventional solver.
+- **D**. Packets may arrive with frozen values. Detect inconsistencies between upstream discharge and downstream arrivals via sequential residual tests with drift correction. Compare against heartbeat alarms with timestamped paired counts and labeled freezes. Streaming CPU and small memory, easy to distribute. False alarms from normal queues and unsynchronized clocks are the main risk. Useful maintenance tool, weak method claim without independent field labels.
+- **E**. Fallback plans can disproportionately delay low-volume approaches. Optimize a finite menu of plans against worst movement-level excess delay with explicit maximum-red constraints. Use movement flows and outage traces, CPU optimization plus paired simulation. Different objective from average network delay, plausible operations study. Infeasibility under saturation and lack of calibrated pedestrian demand limit claims about equity.
+- **F**. Rare long interruptions may dominate tail delay. Use stratified splitting over a calibrated burst process with likelihood weights and independent replications. Requires credible timestamped outage logs, many CPU rollouts and careful effective-sample diagnostics. Could quantify reliability budgets. Without frequency data real risk is unidentified. Strong statistical content but established sampling ideas.
+- **G**. Missing lane counts distort coordination. Fit a graph predictor with calibrated prediction intervals and a stale-input fallback. Requires labeled lane time series, missingness models, training and retuning across cities, preferably a GPU. Fast inference could benefit many sites. LMP-GNN already addresses the central idea. Synthetic missingness and distribution shift limit even a replication claim.
+- **H**. Validate regional fallback against replayed field events in a controller-in-the-loop twin. Align event logs, communication alarms, controller configurations and demand, replay incidents and measure recovery. External agency data, timing hardware and integration dominate. Direct practice value and potential field study, currently blocked by access and calibration.
+
+A is provisional. Its lead over B is small enough that reducing A's novelty by two points would put B ahead. If equivalent prior work is identified, pivot to replicated benchmark engineering or reassess B. Do not call A a new theorem of general control. H has high upside but unavailable inputs. D is feasible but conventional. The [evidence matrix](EVIDENCE.md) records the limits of this choice.

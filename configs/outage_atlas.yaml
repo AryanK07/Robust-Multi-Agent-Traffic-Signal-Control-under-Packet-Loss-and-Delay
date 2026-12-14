@@ -1,0 +1,13 @@
+# Development census, never pooled with Phase 11
+seeds: [62011, 62012, 62013]
+# Mean departure spacing (seconds) on west, south-X, south-Y
+profiles:
+  balanced: [4, 6, 6]
+  arterial: [2, 7, 4]
+demand_seconds: 90
+horizon: 180
+minimum_green: 5
+yellow: 3
+starts: [15, 25, 35, 45, 55, 65, 75, 85]
+max_length: 12
+extra_ticks: [0, 4]  # loss, or 4 seconds extra delay

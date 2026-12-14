@@ -2017,3 +2017,10 @@ network, metrics, reward and hypotheses, while exposing served/opposed demand
 and signal-transition timing to all compared variants equally. This is a
 development methodology revision, not a change to completed experiments.
 Final evaluation remains subject to a separately frozen protocol.
+
+## Independent redesign track, 2026-12-14
+
+The requested first-principles redesign is prototyped separately under
+[Outage Atlas](docs/redesign/PROTOCOL.md). It studies the cost and accuracy of
+simulation-based interruption assessment. The original title, historical
+hypotheses and data remain applicable to the archived Phase 11 project.
