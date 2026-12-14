@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Implemented shared-prefix replay and a segment tree for first incompatible
+  counts, plus paired comparisons against the previous interval code.
+
 - Added a separate exhaustive reference runner for the warmed receiver
   study frozen in `8242941`. Retained the previous SUMO adapter and inputs.
 

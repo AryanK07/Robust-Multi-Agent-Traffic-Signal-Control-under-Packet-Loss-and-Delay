@@ -36,3 +36,18 @@ Protocol commit `8242941`. Install the [pinned research environment](REPRODUCTIO
 python scripts/run_external.py --fetch
 python scripts/run_warm.py --output results/outage_atlas/warm_ref_001 2> results/outage_atlas/warm_ref_001.stderr.log
 ```
+
+After the reference workers exit, run the comparison and scaling commands sequentially. Both commands select simulations from configuration and their own traces only.
+
+```powershell
+python scripts/run_warm_grouped.py --output results/outage_atlas/warm_grouped_001 2> results/outage_atlas/warm_grouped_001.stderr.log
+python scripts/run_warm_scaling.py --output results/outage_atlas/warm_scaling_001 2> results/outage_atlas/warm_scaling_001.stderr.log
+```
+
+## Search argument
+
+Write q for main minus side queue and z for the received integer count. On eligible main green, acceptance requires z ≥ q+1 and rejection requires z ≤ q. On eligible side green the corresponding constraints are z ≤ q−1 and z ≥ q. Ineligible ticks accept any count for a recorded hold. A segment tree stores intersections of these per-tick ranges. The earliest incompatible observation for a constant held count is found by skipping compatible subtrees and descending the first incompatible one. The initial hold uses the sample immediately before onset s.
+
+For a delay d the held value applies up to but excluding s+d. Starting at s+d, a continuing burst supplies sample t−d at tick t. A right-to-left scan for each delay stores the next incompatible shifted observation. Use this table only if the held prefix survived until s+d. A failure at t sets upper length t−s because recovery precedes the decision at the endpoint. Healthy mismatches must lie inside the interruption, yielding the original lower length and feasibility test. Equal accepted decisions and paired deterministic resets imply identical physical history by induction under the [model contract](PROTOCOL.md).
+
+With T ticks, S starts, D modes and length bound L per trace, prefix and pilot scans take O(T + SDL) time in the worst case for compact output. The tree takes O(T + DT + S log T + SD), including the shift tables. Storage is O(T + DT + SD). Small L, rapid disagreement and threshold costs may favour a direct scan. Expanding a dense map still costs Ω(SDL) entries. The implementation also scans pending cases for each representative. None of these indices changes the number of distinct trajectories under the same exact contract.
