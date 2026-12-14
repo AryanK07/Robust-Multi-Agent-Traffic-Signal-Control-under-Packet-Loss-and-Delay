@@ -6,9 +6,9 @@ incrementally according to [PROJECT_SPEC.md](./PROJECT_SPEC.md).
 
 ## Current status
 
-The active research direction is **Outage Atlas**. See the
-[publication roadmap](docs/redesign/PUBLICATION_ROADMAP.md) for the proposed
-validation and drafting schedule.
+The active research direction is **Outage Atlas**. Phase 12 is in progress.
+See the [observation-window audit and exhibit sources](docs/redesign/PHASE12_EVIDENCE.md)
+and [publication roadmap](docs/redesign/PUBLICATION_ROADMAP.md).
 
 [Outage Atlas review candidate](docs/redesign/RELEASE.md) ·
 [Independent review worksheet](docs/redesign/REVIEW_PACKET.md)
@@ -28,8 +28,7 @@ validation and drafting schedule.
 
 All 14,408 new case records were recovered. Only two first decisions
 accounted for all 166 changed windows. The extension rule never acted
-on the new periods, so the sensitivity criterion failed. Phase 12 remains
-on hold.
+on the new periods, so the sensitivity criterion failed.
 
 ## Earlier operating study
 
@@ -51,7 +50,7 @@ Ubuntu, with matching traffic and action records.
 windows matched exhaustive simulation. Atlas and direct replay both used
 24 simulations in the main comparison. All changed actions began with
 an empty receiver cache in Cologne. Both predeclared research criteria
-failed. Phase 12 remains on hold.
+failed.
 
 **[Outage Atlas redesign and results](docs/redesign/README.md)** ·
 [Run and verify](docs/redesign/REPRODUCTION.md) · [Measured cases](docs/redesign/evidence/report.md)

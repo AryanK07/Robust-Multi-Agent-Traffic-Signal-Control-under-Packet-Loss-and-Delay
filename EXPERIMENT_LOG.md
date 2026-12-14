@@ -1,5 +1,14 @@
 # Experiment Log
 
+## Phase 12 descriptive recovery audit — 2026-12-14
+
+Retrospective analysis of the operating and transfer case files at
+`aa99af3`. No new SUMO runs, exclusions, tuning or changes to original
+campaigns. Follow-up after the burst ranged from 1 to 99 controlled
+ticks. Of 540 operating and 720 transfer windows with fewer than ten
+recovery ticks, none changed the observed intervention history.
+See [exhibit provenance and scope](docs/redesign/PHASE12_EVIDENCE.md).
+
 ## Outage Atlas rc1_physical and rc1_fixed — 2026-12-14
 
 Fresh GitHub clone at `5ae7aadc7c6a9b98ab19baafe7bb248d752ce00d`.

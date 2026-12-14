@@ -27,7 +27,11 @@ The [venue review](docs/redesign/VENUE_REVIEW.md) recommends SIMULATION
 as a provisional target for a human-led methods draft after approval.
 The [investigator worksheet](docs/redesign/REVIEW_PACKET.md) is available.
 Raw archives restored locally. Independent investigator review is pending.
-Phase 12 has not started.
+Phase 12 is in progress for Outage Atlas. The first working draft and
+300 dpi exhibits are available locally for human review. See the
+[observation-window audit](docs/redesign/PHASE12_EVIDENCE.md).
+All 160 tests passed and the original archive audit reproduced 25 files.
+No preprint or manuscript submission has been made.
 No agency data, field deployment or final novelty claim. The remaining
 sections describe the archived project.
 

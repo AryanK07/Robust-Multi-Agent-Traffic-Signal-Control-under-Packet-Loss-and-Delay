@@ -98,14 +98,14 @@ def timings(root):
     return fig
 
 
-def generate(root, target):
+def generate(root, target, *, dpi=150):
     target.mkdir(exist_ok=False, parents=True)
     with plt.rc_context({"text.color": INK, "axes.labelcolor": INK, "axes.titleweight": "bold",
                          "axes.spines.top": False, "axes.spines.right": False,
                          "axes.spines.left": False, "axes.edgecolor": "#A7B3BC"}):
         for plot in (decisions, timings):
             fig = plot(root)
-            fig.savefig(target/f"{plot.__name__}.png", dpi=150)
+            fig.savefig(target/f"{plot.__name__}.png", dpi=dpi)
             plt.close(fig)
 
 

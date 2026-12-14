@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+- Started the Phase 12 author-review draft. Added reproducible tables,
+  300 dpi figure export and checks of observed recovery time. Documented
+  the mismatch between the original horizon and stated recovery minimum.
+
 - Checked the candidate from a fresh GitHub clone. Preserved the repeat
   separately, tested agreement and recorded the short-cap timing reversal.
   Reviewed intended claims and venue requirements.

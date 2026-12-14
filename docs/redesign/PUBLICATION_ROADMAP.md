@@ -48,11 +48,12 @@ Completed the [clean checkout review](CLEAN_REVIEW.md), [investigator packet](RE
 
 **Outcome.** Recommend a human-led methods draft for SIMULATION after explicit approval. The original and repeated long-cap criteria passed. Short-cap ordering varied and complete evaluation missed the runtime target. Literature priority and external validity remain open.
 
-## Weeks 4–5 — Phase 12, after explicit approval
+## Weeks 4–5 — Phase 12 in progress
 
-- [ ] Draft the methods paper around one engineering question. Which single-link telemetry interruptions require a fresh simulation to recover the executed signal sequence?
-- [ ] Generate figures and tables from saved outputs. Show equivalence intervals, distinct first-decision points, the matching-time comparison and the complete runtime comparison. Include inactive periods and adverse results.
-- [ ] Address threats to validity, check citations and rerun the artifact instructions. Review the manuscript and confirm authorship, venue and submission separately.
+- [x] Prepare an internal working draft on which single-link telemetry interruptions require a fresh simulation to recover the executed signal sequence.
+- [x] Generate tables and 300 dpi figures from saved outputs covering duration classes, first decisions, matching and complete runtime, including inactive periods and adverse results.
+- [x] Check reference metadata, rerun the archive verifier and record the [recovery-window discrepancy](PHASE12_EVIDENCE.md).
+- [ ] Obtain human scientific review and revise the argument. Confirm authorship, rights, disclosures, venue and submission separately.
 
 ## Extensions outside the critical path
 

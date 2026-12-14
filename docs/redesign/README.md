@@ -1,6 +1,8 @@
 # Outage Atlas — Exact simulation reuse for traffic-signal telemetry interruptions
 
-**[Publication roadmap](PUBLICATION_ROADMAP.md)** · Current scope, evidence limits and the proposed Phase 12 decision.
+**[Publication roadmap](PUBLICATION_ROADMAP.md)** · Phase 12 working draft in review.
+
+[Observation-window audit and manuscript exhibit sources](PHASE12_EVIDENCE.md)
 
 [Review candidate and reproducibility commands](RELEASE.md) · [Investigator worksheet](REVIEW_PACKET.md)
 
