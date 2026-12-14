@@ -2,6 +2,11 @@
 
 **[Publication roadmap](PUBLICATION_ROADMAP.md)** · Current scope, evidence limits and the proposed Phase 12 decision.
 
+**Week 1 findings.** Read the [prior-art comparison](PRIOR_ART.md) and
+[technical note](FORMAL_ANALYSIS.md). A longest burst identifies where
+duration classes split at a fixed onset and fault mode. The archived
+comparison is retrospective and supplies no new traffic measurements.
+
 **Latest follow-up.** The [transfer test](TRANSFER_FINDINGS.md) recovered
 all outcomes but failed the sensitivity criterion across controllers.
 The earlier [cross-machine reproduction](REPRODUCTION_RESULT.md) matched.

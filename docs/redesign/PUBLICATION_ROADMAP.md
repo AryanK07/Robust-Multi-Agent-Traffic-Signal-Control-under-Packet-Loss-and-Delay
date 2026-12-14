@@ -14,11 +14,15 @@
 
 ## Week 1 — Establish the contribution
 
-- [ ] Update the [prior-art matrix](EVIDENCE.md) with a dated, reproducible search and citation follow-up. Cover timed pattern matching, inverse timing synthesis, transient fault pruning, checkpoint reuse and decision-equivalent simulation. Record the closest competing method and the precise overlap.
-- [ ] Put the [interval argument](PROTOCOL.md) and [indexed search](WARM_PROTOCOL.md) in one technical note. State the deterministic reset, single contiguous burst, newest-packet cache and controller-state assumptions. Distinguish action equivalence from equality of traffic metrics.
-- [ ] Derive the cost of preprocessing, compact queries, full table expansion and representative simulation separately. Identify the no-reuse worst case and a concrete failure outside the model, such as a rejected request that sets a hidden latch.
+Completed for the current scope. [Prior-art review and search record](PRIOR_ART.md) · [Formal analysis and limits](FORMAL_ANALYSIS.md) · [Retrospective evidence](duration_check.json).
+
+- [x] Update the [prior-art matrix](EVIDENCE.md) with a dated, reproducible search and citation follow-up. Cover timed pattern matching, inverse timing synthesis, transient fault pruning, checkpoint reuse and decision-equivalent simulation. Record the closest competing method and the precise overlap.
+- [x] Put the [interval argument](PROTOCOL.md) and [indexed search](WARM_PROTOCOL.md) in one technical note. State the deterministic reset, single contiguous burst, newest-packet cache and controller-state assumptions. Distinguish action equivalence from equality of traffic metrics.
+- [x] Derive the cost of preprocessing, compact queries, full table expansion and representative simulation separately. Identify the no-reuse worst case and a concrete failure outside the model, such as a rejected request that sets a hidden latch.
 
 **Decision.** Write one defensible contribution statement with a source or test for each part. If existing work already supplies the same characterization, assess a reproducible benchmark or application paper. Avoid a priority claim.
+
+**Outcome.** Pursue the single-burst duration characterization. One longest rollout identifies all within-group first differences under the stated assumptions. Generic representative selection and simulation reuse are established techniques. The targeted review does not establish priority.
 
 ## Week 2 — Resolve the main technical uncertainty
 

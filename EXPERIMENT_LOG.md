@@ -1,5 +1,18 @@
 # Experiment Log
 
+## Retrospective duration comparison — 2026-12-14
+
+No new simulation. The [checker](scripts/check_duration.py) reads
+`warm_ref_001` at `0288787` and `transfer_001` at `0697814` using the original
+configurations, periods and seeds. Each fixed block, start and mode uses the
+ten-tick rollout to predict where lengths zero through ten differ. The
+[audit record](docs/redesign/duration_check.json) includes source inventory
+digests and all nonempty cut lists. All 138,600 first-difference comparisons
+matched, including 2,136 pairs with different actions. Only 85 of 2,520
+groups were nonconstant. Overlapping comparisons are dependent. This
+post hoc check does not change the original campaign criteria or timings.
+See [interpretation and commands](docs/redesign/FORMAL_ANALYSIS.md).
+
 ## Two-controller transfer study transfer_001 — 2026-12-14
 
 [Protocol](docs/redesign/TRANSFER_PROTOCOL.md) `f330f9a`, simulation commit

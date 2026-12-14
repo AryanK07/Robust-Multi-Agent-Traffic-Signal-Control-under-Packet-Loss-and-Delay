@@ -1,5 +1,11 @@
 # Prior art and novelty challenge
 
+**Week 1 update.** The [claim review and search record](PRIOR_ART.md)
+identifies behavioral cartography as the closest precedent for the outer
+loop and symbolic simulation coverage as a close precedent for generalizing
+from a recorded trajectory. See the [technical note](FORMAL_ANALYSIS.md)
+for the narrower duration result and explicit failure cases.
+
 Targeted search on 14 December 2026. Publisher records, primary abstracts, papers, vendor materials and repository documentation were checked across traffic control, simulation testing and formal methods. Search terms included traffic signal communication reliability, missing lane counts, incident robustness, coordinated pressure, fault-space pruning, simulation replay, trace preservation and parameter synthesis. This is a scoped landscape, not a systematic review, patent search or exhaustive full-text clearance. Abstract-level comparisons cannot prove absence. Dates refer to publication or preprint submission where shown.
 
 |Primary reference|Already established|What our test must distinguish|

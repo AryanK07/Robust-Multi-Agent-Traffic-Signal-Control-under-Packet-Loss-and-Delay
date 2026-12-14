@@ -10,6 +10,9 @@ The active research direction is **Outage Atlas**. See the
 [publication roadmap](docs/redesign/PUBLICATION_ROADMAP.md) for the proposed
 validation and drafting schedule.
 
+[Technical note and executable checks](docs/redesign/FORMAL_ANALYSIS.md) ·
+[Prior-art comparison](docs/redesign/PRIOR_ART.md)
+
 **[Two-controller transfer study](docs/redesign/TRANSFER_FINDINGS.md)** ·
 [Generated report](docs/redesign/transfer_v1/report.md) ·
 [Cross-machine reproduction](docs/redesign/REPRODUCTION_RESULT.md)

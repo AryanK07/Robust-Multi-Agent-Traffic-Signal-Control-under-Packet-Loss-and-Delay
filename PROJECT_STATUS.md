@@ -14,7 +14,12 @@ runtime criterion. The [hosted Linux reproduction](docs/redesign/REPRODUCTION_RE
 matched the Windows operating records and timing decisions. The later
 [two-controller study](docs/redesign/TRANSFER_FINDINGS.md) passed exact
 recovery but failed sensitivity across both controllers and cities.
-133 tests passed via `python -m pytest -q` and compilation passed.
+Week 1 completed the [targeted literature review](docs/redesign/PRIOR_ART.md)
+and [formal analysis](docs/redesign/FORMAL_ANALYSIS.md). Retrospective
+checks matched first differences for all 138,600 archived duration pairs.
+139 tests passed via `python -m pytest -q` and compilation passed.
+The next proposed stage is a bounded validation of extension behavior
+and fixed-onset matching cost. No new campaign has started.
 Raw archives restored locally. Independent investigator review is pending.
 Phase 12 has not started.
 No agency data, field deployment or final novelty claim. The remaining
