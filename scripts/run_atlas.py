@@ -13,7 +13,7 @@ import traceback
 import yaml
 
 from traffic_control.atlas.corridor import network
-from traffic_control.atlas.study import evaluate, report
+from traffic_control.atlas.study import accelerated, evaluate, report
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -38,6 +38,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config", type=Path, default=ROOT/"configs/outage_atlas.yaml")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--fast", action="store_true", help="use representatives only, without exhaustive validation")
     args = parser.parse_args()
     cfg = yaml.safe_load(args.config.read_bytes())
     validate(cfg)
@@ -50,7 +51,8 @@ def main():
         parser.error("commit tracked source changes first")
     files = [*sorted((ROOT/"src/traffic_control/atlas").glob("*.py")), Path(__file__).resolve(),
              ROOT/"src/traffic_control/environment/trip_metrics.py"]
-    manifest = dict(config=cfg, git=git("rev-parse", "HEAD"), python=platform.python_version(),
+    manifest = dict(config=cfg, mode="fast" if args.fast else "validate",
+                    git=git("rev-parse", "HEAD"), python=platform.python_version(),
                     platform=platform.platform(), libsumo=version("libsumo"), yaml=version("PyYAML"),
                     netconvert=subprocess.check_output(["netconvert", "--version"], text=True).splitlines()[0],
                     created=datetime.now(timezone.utc).isoformat(),
@@ -62,10 +64,16 @@ def main():
         blocks = []
         for name, periods in cfg["profiles"].items():
             for seed in cfg["seeds"]:
-                block = evaluate(out/f"{name}-{seed}", cfg, seed, periods, bool(len(blocks) % 2))
+                path = out/f"{name}-{seed}"
+                block = (accelerated(path, cfg, seed, periods) if args.fast else
+                         evaluate(path, cfg, seed, periods, bool(len(blocks) % 2)))
                 blocks.append(block)
-                print(block["block"], block["grouped_runs"], "representatives verified", flush=True)
-        result, table = report(blocks)
+                print(block["block"], block["grouped_runs"], "representatives", flush=True)
+        if args.fast:
+            result = dict(blocks=blocks, validation="representative simulations only")
+            table = "# Grouped estimates only\n\nNo exhaustive validation performed in this run.\n"
+        else:
+            result, table = report(blocks)
         (out/"report.md").write_text(table, encoding="utf8")
         (out/"summary.json").write_text(json.dumps(result, indent=2), encoding="utf8")
         checksums = {p.relative_to(out).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()

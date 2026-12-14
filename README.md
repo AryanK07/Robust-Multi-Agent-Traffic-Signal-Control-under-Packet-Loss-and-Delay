@@ -16,6 +16,10 @@ python scripts/run_atlas.py --output results/outage_atlas/reproduction_001
 ```
 
 Choose a new output name each time. This uses its own synthetic corridor.
+Add `--fast` to run only the representatives. Verify against an exhaustive
+run with `python scripts/check_atlas.py DIRECT_DIR FAST_DIR NEW_REPORT_DIR`.
+Fast mode expands physical outcomes only. Its requests and packet arrivals
+cannot be inferred from other members of a signal class.
 
 **Phase 11 audit, controlled follow-up, analysis and verified research archive
 are complete. Phase 12 has not started.**

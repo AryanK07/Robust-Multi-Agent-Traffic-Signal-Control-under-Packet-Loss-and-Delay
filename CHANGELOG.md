@@ -4,6 +4,9 @@
 
 ### Outage Atlas research prototype
 
+- Added a standalone grouped mode and a cross-run checker that verifies
+  stored hashes and trip metrics before generating the sensitivity map.
+
 - Added a two-signal SUMO corridor, explicit delivery calendar and separate
   exhaustive and grouped runners with per-case trace and trip verification.
 

@@ -21,6 +21,32 @@ def key(case):
     return f"{case.start}-{case.length}-{case.extra}"
 
 
+def accelerated(block: Path, cfg, seed, periods):
+    """Run representatives only and expand their traffic outcomes to the requested grid."""
+    block.mkdir()
+    count = demand(block, seed, periods, cfg["demand_seconds"])
+    records = {}
+
+    def run(case):
+        frames, records[case] = simulate(block, block/key(case), cfg, seed, count, case)
+        return frames
+
+    owners, certificates = cover(grid(cfg), run)
+    reference = records[NOMINAL]["metrics"]
+    rows = []
+    for case, rep in sorted(owners.items()):
+        record = records[rep]
+        rows.append(dict(start=case.start, length=case.length, extra=case.extra,
+                         representative=key(rep), physical_sha256=record["physical_sha256"],
+                         delta_wait=record["metrics"]["average_waiting_time"]-reference["average_waiting_time"],
+                         **record["metrics"]))
+    bands = {key(rep): {f"{s}-{d}": band for (s, d), band in bounds.items()}
+             for rep, bounds in certificates}
+    for name, data in (("bands", bands), ("cases", rows)):
+        (block/f"{name}.json").write_text(json.dumps(data, indent=2, allow_nan=False), encoding="utf8")
+    return dict(block=block.name, windows=len(rows), grouped_runs=len(records), healthy=reference)
+
+
 def evaluate(block: Path, cfg, seed, periods, reverse):
     block.mkdir()
     count = demand(block, seed, periods, cfg["demand_seconds"])
